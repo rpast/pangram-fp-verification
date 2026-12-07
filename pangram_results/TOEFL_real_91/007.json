@@ -1,0 +1,33 @@
+{
+ "index": 7,
+ "sha256": "f32fd69f3b20e3cb1764412ef910244170d25f848fe010f33ee74052bf379fa1",
+ "words": 104,
+ "queried_at": "2026-12-07T14:36:54.765444+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "My experiences in an internship was rather challenging. My major job was to work with some Nigerian students. My English was poor at that time, and you know Nigerian English is a lot different from American English. In the first two weeks I can hardly understand what they are talking about let alone working with them. So I walked with them every day after work, asking about their culture, and introducing China to them. And I was grateful that they are really nice people, they helped me a lot. At the end of the summer, we've become good friends and kept contact ever since.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "My experiences in an internship was rather challenging. My major job was to work with some Nigerian students. My English was poor at that time, and you know Nigerian English is a lot different from American English. In the first two weeks I can hardly understand what they are talking about let alone working with them. So I walked with them every day after work, asking about their culture, and introducing China to them. And I was grateful that they are really nice people, they helped me a lot. At the end of the summer, we've become good friends and kept contact ever since.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 578,
+    "word_count": 105,
+    "token_length": 118
+   }
+  ]
+ }
+}

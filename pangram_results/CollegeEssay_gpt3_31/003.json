@@ -1,0 +1,33 @@
+{
+ "index": 3,
+ "sha256": "34f0870a8641f06ab757b2806309160d68ffa28fa6c2a9b5a46443b4f5ab3ac5",
+ "words": 171,
+ "queried_at": "2026-12-07T14:41:42.816200+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I faced a big challenge during my junior year of high school when I was diagnosed with a chronic illness that required me to undergo multiple surgeries and lengthy hospitalizations.\n\nThis setback had a major impact on me both physically and emotionally. I had to miss school for long periods of time, which caused me to fall behind in my classes and feel isolated from my peers. I struggled with feelings of frustration, sadness, and uncertainty about my future.\n\nHowever, through this experience, I also learned important lessons about resilience, persistence, and the value of asking for help. I learned to lean on my family and friends for support, and to advocate for myself when it came to medical treatment and accommodations at school.\n\nUltimately, this experience taught me that setbacks can be opportunities for growth and for discovering inner strengths that we may not have known we had. It also inspired me to pursue a career in healthcare so that I can help others who are going through similar challenges.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "I faced a big challenge during my junior year of high school when I was diagnosed with a chronic illness that required me to undergo multiple surgeries and lengthy hospitalizations.\nThis setback had a major impact on me both physically and emotionally. I had to miss school for long periods of time, which caused me to fall behind in my classes and feel isolated from my peers. I struggled with feelings of frustration, sadness, and uncertainty about my future.\nHowever, through this experience, I also learned important lessons about resilience, persistence, and the value of asking for help. I learned to lean on my family and friends for support, and to advocate for myself when it came to medical treatment and accommodations at school.\nUltimately, this experience taught me that setbacks can be opportunities for growth and for discovering inner strengths that we may not have known we had. It also inspired me to pursue a career in healthcare so that I can help others who are going through similar challenges.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1016,
+    "word_count": 171,
+    "token_length": 192
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 1,
+ "sha256": "4369c18c479988de0eb19255672f5d7b13adc52e163c79a16a063ea11d08ebb8",
+ "words": 284,
+ "queried_at": "2026-12-07T14:41:35.016235+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Gratitude has not always come easily to me. I tend to focus on what I don’t have rather than what I do. But there was one moment that changed my perspective forever. A friend of mine surprised me one day by taking me out to lunch. This may sound like a small thing, but it meant the world to me.\n\nI was going through a tough time at that point in my life. I was feeling isolated and discouraged. But that simple act of kindness from my friend lifted me up and made me feel seen and appreciated. It made me realize that even though I didn’t have everything I wanted, I did have people who cared about me.\n\nSince then, I’ve made a conscious effort to be more grateful for the people and experiences in my life. I’ve started to focus on what I have instead of what I lack. This has had a profound effect on my motivation and outlook. I’m more optimistic about the future, more willing to take risks, and more resilient in the face of setbacks.\n\nI’ve also started to pay it forward. I’ve gone out of my way to do kind things for others- even when it’s not convenient or easy. I’ve found that making others happy has an incredible way of making myself happy too. It’s a win-win.\n\nOverall, I’m still a work in progress when it comes to gratitude. But that one lunch with my friend was a turning point for me. It showed me that a small act of kindness can go a long way, and that focusing on what we have rather than what we lack can truly change our lives for the better.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 4.778052117574932e-28,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "Gratitude has not always come easily to me. I tend to focus on what I don’t have rather than what I do. But there was one moment that changed my perspective forever. A friend of mine surprised me one day by taking me out to lunch. This may sound like a small thing, but it meant the world to me.\nI was going through a tough time at that point in my life. I was feeling isolated and discouraged. But that simple act of kindness from my friend lifted me up and made me feel seen and appreciated. It made me realize that even though I didn’t have everything I wanted, I did have people who cared about me.\nSince then, I’ve made a conscious effort to be more grateful for the people and experiences in my life. I’ve started to focus on what I have instead of what I lack. This has had a profound effect on my motivation and outlook. I’m more optimistic about the future, more willing to take risks, and more resilient in the face of setbacks.\nI’ve also started to pay it forward. I’ve gone out of my way to do kind things for others- even when it’s not convenient or easy. I’ve found that making others happy has an incredible way of making myself happy too. It’s a win-win.\nOverall, I’m still a work in progress when it comes to gratitude. But that one lunch with my friend was a turning point for me. It showed me that a small act of kindness can go a long way, and that focusing on what we have rather than what we lack can truly change our lives for the better.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1461,
+    "word_count": 296,
+    "token_length": 328
+   }
+  ]
+ }
+}

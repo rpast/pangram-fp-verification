@@ -1,0 +1,33 @@
+{
+ "index": 5,
+ "sha256": "8c64f9c7536b1526cb7b554ea2a66388454f755f8ee590a64b3f98f8bcb3fa74",
+ "words": 106,
+ "queried_at": "2026-12-07T14:36:46.770794+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I definitely believe that TV programs are bringing negative influences on our society, here are some of the reasons. First, families used to get together after dinner and talk about their day, to share their joy and sorrow, to play games and have fun. But now, the only thing they do now is sitting in the couch, watching TV for entertainment. And second, working out is a much better choice than watching TV. Obesity and heart attack are now very serious problems in this country, a major cause of it is that people like to sit in front of TV all day and eat junk food.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I definitely believe that TV programs are bringing negative influences on our society, here are some of the reasons. First, families used to get together after dinner and talk about their day, to share their joy and sorrow, to play games and have fun. But now, the only thing they do now is sitting in the couch, watching TV for entertainment. And second, working out is a much better choice than watching TV. Obesity and heart attack are now very serious problems in this country, a major cause of it is that people like to sit in front of TV all day and eat junk food.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 570,
+    "word_count": 106,
+    "token_length": 120
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 86,
+ "sha256": "5e20d063456f55356f0e7a10c2e9eaaf4e191cadec4b6ed4ba10bd88bed87fcd",
+ "words": 100,
+ "queried_at": "2026-12-07T14:41:18.399495+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "There's no doubt that I will choose to be an engineer. Being an engineer is something I've always been looking forward to since I was a little kid. It will allow me to bring out my creativity in my daily work, that's just like dreams coming true. And I'd like it if I can build something that would last much longer even after I am gone, and seeing people benefit from my design will definitely give me great satisfaction. So going to engineering school really is a brand new start of my life. That's why it's so important to me.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "There's no doubt that I will choose to be an engineer. Being an engineer is something I've always been looking forward to since I was a little kid. It will allow me to bring out my creativity in my daily work, that's just like dreams coming true. And I'd like it if I can build something that would last much longer even after I am gone, and seeing people benefit from my design will definitely give me great satisfaction. So going to engineering school really is a brand new start of my life. That's why it's so important to me.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 529,
+    "word_count": 106,
+    "token_length": 114
+   }
+  ]
+ }
+}

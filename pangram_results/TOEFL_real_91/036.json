@@ -1,0 +1,33 @@
+{
+ "index": 36,
+ "sha256": "0d490cba3e5205ffb65f92749e9233ab060765a2b9ef008ff5cb84a1f71aaf4e",
+ "words": 100,
+ "queried_at": "2026-12-07T14:38:33.722566+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "There is no doubt that my favorite sport is swimming. It is scientific fact that swimming is the best exercise you can do. It requires both upper and lower strength, and it's all about endurance and stamina, which is essential in building up your body. When you swim for competition you are going to burn more calories in 20 minutes than you would in an hour in most other sports. Not to mention the indirect effects of swimming. Swimming in a pool rather than sitting there staring at the computer screen will certainly benefit both your physical and mental condition.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "There is no doubt that my favorite sport is swimming. It is scientific fact that swimming is the best exercise you can do. It requires both upper and lower strength, and it's all about endurance and stamina, which is essential in building up your body. When you swim for competition you are going to burn more calories in 20 minutes than you would in an hour in most other sports. Not to mention the indirect effects of swimming. Swimming in a pool rather than sitting there staring at the computer screen will certainly benefit both your physical and mental condition.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 569,
+    "word_count": 101,
+    "token_length": 112
+   }
+  ]
+ }
+}

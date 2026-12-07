@@ -1,0 +1,33 @@
+{
+ "index": 0,
+ "sha256": "b2f9b9c3900ced18642af531515ada93158b559447ff3e2ebbd0f034324b34a8",
+ "words": 267,
+ "queried_at": "2026-12-07T14:41:32.361982+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "When I was a sophomore in high school, I was determined to run for the student council president position. I had always been an active member of the council and wanted to take on a leadership role. However, my campaign did not go as planned. One of my competitors spread rumors about me, and my posters were vandalized. The negativity deeply affected me, and I eventually lost the election.\n\nAt first, I was devastated. I had put in so much effort and did not deserve the way I was treated. However, as time passed, I realized that the experience taught me valuable lessons. Firstly, I learned that there will always be people who try to tear me down, but it's important not to let their negativity affect me. Secondly, I discovered that I don't need a title to express my passion for leadership and helping others. I continued to be an active member of the student council and dedicated myself to causes that I believed in.\n\nPerhaps most importantly, I learned that failure is not the end. Losing the election didn't mean that all of my hard work was for nothing or that I wasn't fit to be a leader. It simply meant that it wasn't my time yet. I've grown from this experience and am now even more determined to achieve my goals.\n\nIn conclusion, while the obstacles I faced during my student council campaign were difficult, I'm thankful for the lessons they taught me. The experience showed me that with dedication and determination, I can overcome setbacks and become a better leader than ever before.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 4.238227205350409e-39,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "When I was a sophomore in high school, I was determined to run for the student council president position. I had always been an active member of the council and wanted to take on a leadership role. However, my campaign did not go as planned. One of my competitors spread rumors about me, and my posters were vandalized. The negativity deeply affected me, and I eventually lost the election.\nAt first, I was devastated. I had put in so much effort and did not deserve the way I was treated. However, as time passed, I realized that the experience taught me valuable lessons. Firstly, I learned that there will always be people who try to tear me down, but it's important not to let their negativity affect me. Secondly, I discovered that I don't need a title to express my passion for leadership and helping others. I continued to be an active member of the student council and dedicated myself to causes that I believed in.\nPerhaps most importantly, I learned that failure is not the end. Losing the election didn't mean that all of my hard work was for nothing or that I wasn't fit to be a leader. It simply meant that it wasn't my time yet. I've grown from this experience and am now even more determined to achieve my goals.\nIn conclusion, while the obstacles I faced during my student council campaign were difficult, I'm thankful for the lessons they taught me. The experience showed me that with dedication and determination, I can overcome setbacks and become a better leader than ever before.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1500,
+    "word_count": 274,
+    "token_length": 311
+   }
+  ]
+ }
+}

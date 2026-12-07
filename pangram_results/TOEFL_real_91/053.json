@@ -1,0 +1,33 @@
+{
+ "index": 53,
+ "sha256": "8928baa842db935c3c91a4a2c7c2ea843e626cec411c9fe7852e4b151ac960a2",
+ "words": 130,
+ "queried_at": "2026-12-07T14:39:28.624886+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Between team sports and exercising alone, I’d rather exercise alone, personally. If you ask me, it’s better because you can do it any time, for one. For example, if I wanted to get some exercise, but I only played team sports, I’d, uhh, I’d have to call friends or, I don’t know—or find a group of people who played regularly. But on the other hand, if I want to go running, I can just go any time. Also, I can listen to music while running or hiking. You need to talk to communicate when playing a team sport, so you can’t do that… you can’t wear headphones at all. In general, I guess I just like exercising alone better, because I have more control of when and what I do.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.9847657290118604e-43,
+  "fraction_ai_assisted": 2.8275645248013846e-36,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Between team sports and exercising alone, I’d rather exercise alone, personally. If you ask me, it’s better because you can do it any time, for one. For example, if I wanted to get some exercise, but I only played team sports, I’d, uhh, I’d have to call friends or, I don’t know—or find a group of people who played regularly. But on the other hand, if I want to go running, I can just go any time. Also, I can listen to music while running or hiking. You need to talk to communicate when playing a team sport, so you can’t do that… you can’t wear headphones at all. In general, I guess I just like exercising alone better, because I have more control of when and what I do.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.4137825314499974e-36,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 674,
+    "word_count": 138,
+    "token_length": 164
+   }
+  ]
+ }
+}

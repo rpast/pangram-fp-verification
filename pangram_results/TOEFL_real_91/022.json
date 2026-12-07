@@ -1,0 +1,33 @@
+{
+ "index": 22,
+ "sha256": "2f783e80171a716c326eb91f62d20280c203dc6504bf18b2894f9719ad16d58d",
+ "words": 86,
+ "queried_at": "2026-12-07T14:37:44.822325+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I do agree that a higher education means a better career. To begin with, with the advancement of technology and the advancement of the world itself, companies are becoming more complex. If they want their company to succeed, they will need to have intelligent, knowledgeable, and competent individuals working for them. In addition, having a higher education will give you an advantage over the other candidates applying for the same job. Therefore, these reasons are why I agree that a higher education means a better career.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 3.44719422223905e-42,
+  "fraction_ai_assisted": 8.836452582624193e-32,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I do agree that a higher education means a better career. To begin with, with the advancement of technology and the advancement of the world itself, companies are becoming more complex. If they want their company to succeed, they will need to have intelligent, knowledgeable, and competent individuals working for them. In addition, having a higher education will give you an advantage over the other candidates applying for the same job. Therefore, these reasons are why I agree that a higher education means a better career.",
+    "label": "Human Written",
+    "ai_assistance_score": 4.418225997438509e-32,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 526,
+    "word_count": 86,
+    "token_length": 98
+   }
+  ]
+ }
+}

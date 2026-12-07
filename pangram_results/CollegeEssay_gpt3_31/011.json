@@ -1,0 +1,33 @@
+{
+ "index": 11,
+ "sha256": "ef523c50419a8a613af0a8953d00c42c23a3f2422f524a9e3900f30c98509041",
+ "words": 248,
+ "queried_at": "2026-12-07T14:42:12.345196+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "The universe has always intrigued me. The vast expanse of never-ending space and the mysteries it holds captivate me to no end. I remember reading about black holes and the theory of relativity, and I was hooked. I'd spend hours delving into astrophysics, learning about the universe, its origins, and its future.\n\nWhat makes astrophysics such a fascinating subject to me is how it combines physics, mathematics, and astronomy to make sense of our universe. It's a subject that requires one to think deeply and critically, to imagine possibilities beyond the scope of our human understanding. The study of astrophysics has the potential to unravel many of the mysteries of the universe, like how stars are born and die, and how planets form and evolve.\n\nWhen I want to learn more about astrophysics, I turn to the works of renowned astrophysicists like Neil deGrasse Tyson, Stephen Hawking, and Brian Greene. Their books and lectures have helped me understand complex astrophysics concepts better. I also participate in online forums where experts discuss the latest research and discoveries. I have even had the opportunity to stargaze with an astronomy club and observe constellations, planets, and other celestial objects.\n\nIn conclusion, astrophysics is a subject that continues to captivate me. I am fascinated by the universe, and astrophysics provides a means to understand it in a deeper, more meaningful way. It's a subject that challenges my intellect and imagination, and I am eager to continue my exploration of it in college.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 3.365593392695805e-27,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "The universe has always intrigued me. The vast expanse of never-ending space and the mysteries it holds captivate me to no end. I remember reading about black holes and the theory of relativity, and I was hooked. I'd spend hours delving into astrophysics, learning about the universe, its origins, and its future.\nWhat makes astrophysics such a fascinating subject to me is how it combines physics, mathematics, and astronomy to make sense of our universe. It's a subject that requires one to think deeply and critically, to imagine possibilities beyond the scope of our human understanding. The study of astrophysics has the potential to unravel many of the mysteries of the universe, like how stars are born and die, and how planets form and evolve.\nWhen I want to learn more about astrophysics, I turn to the works of renowned astrophysicists like Neil deGrasse Tyson, Stephen Hawking, and Brian Greene. Their books and lectures have helped me understand complex astrophysics concepts better. I also participate in online forums where experts discuss the latest research and discoveries. I have even had the opportunity to stargaze with an astronomy club and observe constellations, planets, and other celestial objects.\nIn conclusion, astrophysics is a subject that continues to captivate me. I am fascinated by the universe, and astrophysics provides a means to understand it in a deeper, more meaningful way. It's a subject that challenges my intellect and imagination, and I am eager to continue my exploration of it in college.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1535,
+    "word_count": 252,
+    "token_length": 323
+   }
+  ]
+ }
+}

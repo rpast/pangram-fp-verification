@@ -1,0 +1,33 @@
+{
+ "index": 46,
+ "sha256": "fa21b7056579cf1be397ea7c5650e1f98b2cd31bdb8fcda338dcd8157341b3b5",
+ "words": 134,
+ "queried_at": "2026-12-07T14:39:06.797145+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "When I was in college, I loved to study until midnight and then go back to my dorm to sleep. The campus was so peaceful at that time, no one was on the street, and all lights were off, it felt that the whole campus belonged to me alone. I always go through a park in the middle of the campus, moonlight slanted through the branches down to the ground, birds stopped tweeting and the occasional chirping of crickets was the only thing you could hear. You would doubt if time had stopped running if not for the cool breeze caressing every inch of your skin. (There were always faint fragrance from flowers you can't name, but it could certainly remind you of the sweetest peaches in summer. Oh how I love the school.)",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.8259116472342347e-35,
+  "fraction_ai_assisted": 4.5030726151078e-40,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "When I was in college, I loved to study until midnight and then go back to my dorm to sleep. The campus was so peaceful at that time, no one was on the street, and all lights were off, it felt that the whole campus belonged to me alone. I always go through a park in the middle of the campus, moonlight slanted through the branches down to the ground, birds stopped tweeting and the occasional chirping of crickets was the only thing you could hear. You would doubt if time had stopped running if not for the cool breeze caressing every inch of your skin. (There were always faint fragrance from flowers you can't name, but it could certainly remind you of the sweetest peaches in summer. Oh how I love the school.)",
+    "label": "Human Written",
+    "ai_assistance_score": 1.825934175629386e-35,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 715,
+    "word_count": 135,
+    "token_length": 157
+   }
+  ]
+ }
+}

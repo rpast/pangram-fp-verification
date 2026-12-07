@@ -1,0 +1,33 @@
+{
+ "index": 61,
+ "sha256": "d2c2633f486c1ed7034a1113936c0bb346bde78a6d60d3cb222dfcd0c6f4e521",
+ "words": 76,
+ "queried_at": "2026-12-07T14:39:56.754399+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Living in a big city can provide people with a range of benefits. Now, I am studying in Guangzhou, a big and modern city in my country. My life is totally different from the past. Now I can receive better education, experience new things, get more job opportunities and so on. I feel energetic and motivated everyday!Besides, the basic infrastructure in big city is perfect, because there are some museums, hospitals, schools, libraries and so on",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Living in a big city can provide people with a range of benefits. Now, I am studying in Guangzhou, a big and modern city in my country. My life is totally different from the past. Now I can receive better education, experience new things, get more job opportunities and so on. I feel energetic and motivated everyday!Besides, the basic infrastructure in big city is perfect, because there are some museums, hospitals, schools, libraries and so on",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 446,
+    "word_count": 77,
+    "token_length": 91
+   }
+  ]
+ }
+}

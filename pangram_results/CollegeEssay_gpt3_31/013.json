@@ -1,0 +1,33 @@
+{
+ "index": 13,
+ "sha256": "5e810bd538ec7221d081d14fb37ab0cd56b3298de492a5fc7daf59cc8494f600",
+ "words": 276,
+ "queried_at": "2026-12-07T14:42:19.276578+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "There have been many moments in my life where people have done things that made me happy or grateful, but one memory stands out. A few years ago, I was dealing with some personal struggles and was feeling lost and alone.\n\nOne day, a friend of mine surprised me with a care package. Inside were all sorts of things that made me smile - my favorite candy, a book from my favorite author, a note of encouragement, and even a small potted plant.\n\nIt was such a simple gesture, but it meant the world to me. Knowing that someone had taken the time to think about me and do something kind made me feel less alone in the world. It reminded me that even when things are tough, there are people around me who care.\n\nThis experience taught me the power of gratitude and kindness. It made me realize that even small acts of kindness can have a profound impact on someone's life. It also motivated me to be more mindful of how I treat others and to make an effort to spread positivity in my own way.\n\nSince then, I have made a conscious effort to express gratitude and kindness whenever I can. Whether it's sending a random text message to a friend or offering to help a stranger, I try to do something small every day to brighten someone's day.\n\nIn conclusion, the care package my friend gave me may have seemed like a small gesture, but its impact on my life was immense. It reminded me of the power of kindness and gratitude and has motivated me to be a more compassionate person.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "There have been many moments in my life where people have done things that made me happy or grateful, but one memory stands out. A few years ago, I was dealing with some personal struggles and was feeling lost and alone.\nOne day, a friend of mine surprised me with a care package. Inside were all sorts of things that made me smile - my favorite candy, a book from my favorite author, a note of encouragement, and even a small potted plant.\nIt was such a simple gesture, but it meant the world to me. Knowing that someone had taken the time to think about me and do something kind made me feel less alone in the world. It reminded me that even when things are tough, there are people around me who care.\nThis experience taught me the power of gratitude and kindness. It made me realize that even small acts of kindness can have a profound impact on someone's life. It also motivated me to be more mindful of how I treat others and to make an effort to spread positivity in my own way.\nSince then, I have made a conscious effort to express gratitude and kindness whenever I can. Whether it's sending a random text message to a friend or offering to help a stranger, I try to do something small every day to brighten someone's day.\nIn conclusion, the care package my friend gave me may have seemed like a small gesture, but its impact on my life was immense. It reminded me of the power of kindness and gratitude and has motivated me to be a more compassionate person.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1466,
+    "word_count": 278,
+    "token_length": 309
+   }
+  ]
+ }
+}

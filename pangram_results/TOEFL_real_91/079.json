@@ -1,0 +1,33 @@
+{
+ "index": 79,
+ "sha256": "3a7e8f655a4b92d55cf3e60024d3bffb92288e9d1924a1cacd0e028b7147d731",
+ "words": 114,
+ "queried_at": "2026-12-07T14:40:55.652884+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "If I had to choose between team sports and exercising alone, I’d definitely play a team sport, like volleyball, my favorite. It’s more enjoyable to spend time with people. There are a couple of reasons I say that. When you’re, uh, with people, you can share the experience, for one. I mean, you can talk, or maybe joke, like, if you’re playing volleyball, say, and you make a mistake—you drop the ball, for instance—your friends can reassure you. But besides that, friends can help motivate you. When you’re exercising alone, on the other hand, you need to motivate yourself. So, my main point is that exercising with people makes the time spent more fun.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 8.715098622610172e-25,
+  "fraction_ai_assisted": 1.5471003758030061e-21,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "If I had to choose between team sports and exercising alone, I’d definitely play a team sport, like volleyball, my favorite. It’s more enjoyable to spend time with people. There are a couple of reasons I say that. When you’re, uh, with people, you can share the experience, for one. I mean, you can talk, or maybe joke, like, if you’re playing volleyball, say, and you make a mistake—you drop the ball, for instance—your friends can reassure you. But besides that, friends can help motivate you. When you’re exercising alone, on the other hand, you need to motivate yourself. So, my main point is that exercising with people makes the time spent more fun.",
+    "label": "Human Written",
+    "ai_assistance_score": 7.744217466731402e-22,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 655,
+    "word_count": 121,
+    "token_length": 150
+   }
+  ]
+ }
+}

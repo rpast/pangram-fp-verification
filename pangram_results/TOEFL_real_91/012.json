@@ -1,0 +1,33 @@
+{
+ "index": 12,
+ "sha256": "74eb332dae929b61e28d14f4386b6f0e8c2960fe1c4a11ed9da5afdc2c98c1fc",
+ "words": 91,
+ "queried_at": "2026-12-07T14:37:11.558980+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Speaking of celebrations, there is one day of the year that is second to none in china, it is the first day of the year in lunar calendar, which is called the Spring Festival by most Chinese people. Even if you are indifferent with festive events, you can not resist the charm of a family reunion dinner which marks the defining feature of the Spring Festival. And during the dinner, family members make toasts for each other in order to wish for joy, peace, health and fortune for the next year.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Speaking of celebrations, there is one day of the year that is second to none in china, it is the first day of the year in lunar calendar, which is called the Spring Festival by most Chinese people. Even if you are indifferent with festive events, you can not resist the charm of a family reunion dinner which marks the defining feature of the Spring Festival. And during the dinner, family members make toasts for each other in order to wish for joy, peace, health and fortune for the next year.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 496,
+    "word_count": 91,
+    "token_length": 104
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 59,
+ "sha256": "e5c675a4ca16556606b33c2bc5f97cfcc5ac0ade9bb2fb662838c8958f9a89bc",
+ "words": 98,
+ "queried_at": "2026-12-07T14:39:50.661993+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I prefer working in offices. We know that for most of situations, working is all about cooperation and communication, which can be seriously affected if you are working alone at home. And when you have problems, it's obviously more efficient to discuss with other people, they may provide another respect of thinking. Studies also show that people are likely to lose focus when working alone. And besides, working in offices can help make friends, which can make you love more about your job. People are social animals, spending too much time alone is not healthy for our minds.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.1999441427828406e-32,
+  "fraction_ai_assisted": 6.764347946988757e-40,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I prefer working in offices. We know that for most of situations, working is all about cooperation and communication, which can be seriously affected if you are working alone at home. And when you have problems, it's obviously more efficient to discuss with other people, they may provide another respect of thinking. Studies also show that people are likely to lose focus when working alone. And besides, working in offices can help make friends, which can make you love more about your job. People are social animals, spending too much time alone is not healthy for our minds.",
+    "label": "Human Written",
+    "ai_assistance_score": 2.1999441427828406e-32,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 578,
+    "word_count": 99,
+    "token_length": 112
+   }
+  ]
+ }
+}

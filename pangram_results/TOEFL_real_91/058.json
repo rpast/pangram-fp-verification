@@ -1,0 +1,33 @@
+{
+ "index": 58,
+ "sha256": "6e487bd059810d5599bfa713839573eff3f07773b8aa842bf979415fbf159315",
+ "words": 124,
+ "queried_at": "2026-12-07T14:39:47.447150+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I think teachers should encourage their students to collaborate on assignments. First of all, this teaches students skills that are useful in the workforce.  For example, in my senior year I had a history class where I worked on a major assignment with five different students.  While working on the assignment, I had to handle scheduling and I even had to deal with interpersonal-conflict between different members of the group.  Both of these things taught me skills that I use almost every day in my career now. Secondly, group projects simply have better outcomes.  Group projects benefit from the expertise of many different people.  As a result, the final project is usually of a higher quality than a student would complete on their own.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I think teachers should encourage their students to collaborate on assignments. First of all, this teaches students skills that are useful in the workforce.  For example, in my senior year I had a history class where I worked on a major assignment with five different students.  While working on the assignment, I had to handle scheduling and I even had to deal with interpersonal-conflict between different members of the group.  Both of these things taught me skills that I use almost every day in my career now. Secondly, group projects simply have better outcomes.  Group projects benefit from the expertise of many different people.  As a result, the final project is usually of a higher quality than a student would complete on their own.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 744,
+    "word_count": 125,
+    "token_length": 144
+   }
+  ]
+ }
+}

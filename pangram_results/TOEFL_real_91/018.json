@@ -1,0 +1,33 @@
+{
+ "index": 18,
+ "sha256": "87a844671bb0187b43350200a81c3751e611a233e78ad3ebd92a1fc3e8372425",
+ "words": 78,
+ "queried_at": "2026-12-07T14:37:31.899058+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "in my opinion, it is my family members and friends who influence me most. The information provided by newspaper, TV, radio or other formats of media can just let us know what has happened and only equip us with knowledge, they are incapable of giving me spiritual satisfaction. Speaking of some issues, we need more specific suggestions. Family members and friends can offer us this kind of information and can give us adequate help to meet the issues.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "in my opinion, it is my family members and friends who influence me most. The information provided by newspaper, TV, radio or other formats of media can just let us know what has happened and only equip us with knowledge, they are incapable of giving me spiritual satisfaction. Speaking of some issues, we need more specific suggestions. Family members and friends can offer us this kind of information and can give us adequate help to meet the issues.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 452,
+    "word_count": 78,
+    "token_length": 87
+   }
+  ]
+ }
+}

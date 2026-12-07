@@ -1,0 +1,33 @@
+{
+ "index": 60,
+ "sha256": "03fe80daef4d1c0c87f2ab440f66e6a70a46fd3d3e84a177ff7bcf6f175c655c",
+ "words": 101,
+ "queried_at": "2026-12-07T14:39:54.380439+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "That would be the moment when I got the result of my college entrance test. We were under huge pressure that day. Finally the phone finally rang and it turned out that I actually did a good job, when my mind was still all blank, my dad said something that brought me back to reality:” Son, I'm so proud of you.” Suddenly I realized that all my hard work had paid off, I didn't let myself and anyone who loves me down, that's the moment I knew it is a brand new start of my life, and that I'll always cherish.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "That would be the moment when I got the result of my college entrance test. We were under huge pressure that day. Finally the phone finally rang and it turned out that I actually did a good job, when my mind was still all blank, my dad said something that brought me back to reality:” Son, I'm so proud of you.” Suddenly I realized that all my hard work had paid off, I didn't let myself and anyone who loves me down, that's the moment I knew it is a brand new start of my life, and that I'll always cherish.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 508,
+    "word_count": 105,
+    "token_length": 118
+   }
+  ]
+ }
+}

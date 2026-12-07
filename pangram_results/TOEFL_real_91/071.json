@@ -1,0 +1,33 @@
+{
+ "index": 71,
+ "sha256": "861e3030cf0f2ae15f293eb4d0f75430282f7e137130f8592fab9f9f965c5f05",
+ "words": 94,
+ "queried_at": "2026-12-07T14:40:32.403399+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "The answer would be TV. I grew up in a very small town, and my family wasn't exactly rich, so we didn't have much chance to travel around. And thus, the only connection between me and the outside world is the TV. By watching TV, I learned about the big cities full of skyscrapers, about the splendid history of my country and about the exotic culture from all over the world. Now traveling has become an important part of my life, and I know it's all because of that little screen from my childhood.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.882391532641144e-28,
+  "fraction_ai_assisted": 1.0379386323301937e-27,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "The answer would be TV. I grew up in a very small town, and my family wasn't exactly rich, so we didn't have much chance to travel around. And thus, the only connection between me and the outside world is the TV. By watching TV, I learned about the big cities full of skyscrapers, about the splendid history of my country and about the exotic culture from all over the world. Now traveling has become an important part of my life, and I know it's all because of that little screen from my childhood.",
+    "label": "Human Written",
+    "ai_assistance_score": 8.0720846942921125e-28,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 499,
+    "word_count": 97,
+    "token_length": 112
+   }
+  ]
+ }
+}

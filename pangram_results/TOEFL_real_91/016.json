@@ -1,0 +1,33 @@
+{
+ "index": 16,
+ "sha256": "4c048ed9c21fefeafde6a7927daa3aa516f1be8ce0e254206e2d6d64b25afc74",
+ "words": 102,
+ "queried_at": "2026-12-07T14:37:26.347768+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Years ago on my journey to Australia, I lived in a house right on the edge of a forest. At night when the heat starts to go away, I loved to light a lamp, sit in a cane chair in the balcony and read a book. It was so peaceful at that time that the cool breeze is the only thing to remind you that time is still running. I love it when moonlight slanted through be branches down the floor, all birds stopped tweeting and the only sound you can hear is occasional chirping from some crickets. Everything was so perfect.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 4.1042541635443856e-27,
+  "fraction_ai_assisted": 4.915076784394725e-38,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Years ago on my journey to Australia, I lived in a house right on the edge of a forest. At night when the heat starts to go away, I loved to light a lamp, sit in a cane chair in the balcony and read a book. It was so peaceful at that time that the cool breeze is the only thing to remind you that time is still running. I love it when moonlight slanted through be branches down the floor, all birds stopped tweeting and the only sound you can hear is occasional chirping from some crickets. Everything was so perfect.",
+    "label": "Human Written",
+    "ai_assistance_score": 4.104253778358397e-27,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 517,
+    "word_count": 102,
+    "token_length": 115
+   }
+  ]
+ }
+}

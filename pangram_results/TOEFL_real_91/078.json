@@ -1,0 +1,33 @@
+{
+ "index": 78,
+ "sha256": "d8d44ecce2d3c64e347eb601804727647ddac3eab4ef2877f0c16394a86257f6",
+ "words": 81,
+ "queried_at": "2026-12-07T14:40:52.692430+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "My favorite room in my house is my study room. There are various books in my study room, such as fashion magazines, inspirational books and so on. Also there is a computer in my study room. The reasons why it is my favorite room is because in my spare time I usually like to surf the internet to pay close attention to new fashion trade or find some valuable books to recharge myself. These books can make me healthier and energetic.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "My favorite room in my house is my study room. There are various books in my study room, such as fashion magazines, inspirational books and so on. Also there is a computer in my study room. The reasons why it is my favorite room is because in my spare time I usually like to surf the internet to pay close attention to new fashion trade or find some valuable books to recharge myself. These books can make me healthier and energetic.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 433,
+    "word_count": 81,
+    "token_length": 89
+   }
+  ]
+ }
+}

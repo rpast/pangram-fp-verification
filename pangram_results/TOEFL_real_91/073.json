@@ -1,0 +1,33 @@
+{
+ "index": 73,
+ "sha256": "183c13b88c4ab22fa23a1f5f8ef16eb5de22eae9971124b927fd5345ad0afc08",
+ "words": 110,
+ "queried_at": "2026-12-07T14:40:39.059541+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I love to stop and look around when travelling. What I love about travelling is not some certain place I previously planned to visit, it is the travelling itself, and the surprises it gives me that I truly enjoy. Before setting off, the only things you know about your destination are from other people's experiences, they may not suit you very well. All places are different from time to time, let alone the fact that people have different preference. I always love to meet local people or other tourists, ask them for advice and adjust my route. Sometimes I even don't get to the place where I planned to visit.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I love to stop and look around when travelling. What I love about travelling is not some certain place I previously planned to visit, it is the travelling itself, and the surprises it gives me that I truly enjoy. Before setting off, the only things you know about your destination are from other people's experiences, they may not suit you very well. All places are different from time to time, let alone the fact that people have different preference. I always love to meet local people or other tourists, ask them for advice and adjust my route. Sometimes I even don't get to the place where I planned to visit.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 613,
+    "word_count": 112,
+    "token_length": 124
+   }
+  ]
+ }
+}

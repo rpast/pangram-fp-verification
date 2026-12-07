@@ -1,0 +1,33 @@
+{
+ "index": 26,
+ "sha256": "b1f0c1aad49c0d7e8eb3c78976a3b94d0ca0c534b7a3c6eba191f75d571ed8e5",
+ "words": 105,
+ "queried_at": "2026-12-07T14:38:01.912105+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I read a lot in my spare time, and the book I just read recently called A Thousand Splendid suns is very useful for me. Simple and plain, the book tells a great story. Two Afghan women from completely different background were brought together by cruel fate, but they never stopped fighting for freedom and love. The book tells me that in spite of all the sufferings the nation has beared for decades, people there still remain the most precious things in the world. I was under a lot of pressure from family and school then, but the book taught me never to lose hope.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I read a lot in my spare time, and the book I just read recently called A Thousand Splendid suns is very useful for me. Simple and plain, the book tells a great story. Two Afghan women from completely different background were brought together by cruel fate, but they never stopped fighting for freedom and love. The book tells me that in spite of all the sufferings the nation has beared for decades, people there still remain the most precious things in the world. I was under a lot of pressure from family and school then, but the book taught me never to lose hope.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 568,
+    "word_count": 105,
+    "token_length": 120
+   }
+  ]
+ }
+}

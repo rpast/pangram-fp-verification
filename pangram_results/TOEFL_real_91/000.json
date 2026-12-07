@@ -1,0 +1,33 @@
+{
+ "index": 0,
+ "sha256": "cd5480c3b07de3b55dcb467a6af0e074bff4d53bc385b14a36e5cd56462678f8",
+ "words": 96,
+ "queried_at": "2026-12-07T14:36:28.961221+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I prefer to cook at home. First of all, it is cheaper and safer than the restaurant. Because I can buy the things needed for cooking, and I can make sure that they are clean and fresh. Second, making a good dinner helps me obtain a sense of achievement. On every Spring festival, I always make dinner for my whole family, they always think that the meal is delicious and we can chat freely around the table. I am really proud of it and I think it can improve the relationship between my family and me.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.265190097922307e-35,
+  "fraction_ai_assisted": 1.5930615356450424e-32,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I prefer to cook at home. First of all, it is cheaper and safer than the restaurant. Because I can buy the things needed for cooking, and I can make sure that they are clean and fresh. Second, making a good dinner helps me obtain a sense of achievement. On every Spring festival, I always make dinner for my whole family, they always think that the meal is delicious and we can chat freely around the table. I am really proud of it and I think it can improve the relationship between my family and me.",
+    "label": "Human Written",
+    "ai_assistance_score": 7.987959454365557e-33,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 501,
+    "word_count": 96,
+    "token_length": 107
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 51,
+ "sha256": "a6bb6ccd4bf03b402b4682ea4cc724275e103cdc1c22cc87a20a7dcba6d1afe3",
+ "words": 86,
+ "queried_at": "2026-12-07T14:39:23.024461+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "In my opinion, a good leader should have the following qualities: confident and kind. The leader should be confident both of himself and his fellow members. Every time he walks in the working group, he should bring a strong feeling of authority, and makes his students feel a definite sense of trust. And the leader should be kind to his fellow members. If a leader is too strict, his fellow members would be afraid to ask questions, and that will decrease the efficiency of their work.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "In my opinion, a good leader should have the following qualities: confident and kind. The leader should be confident both of himself and his fellow members. Every time he walks in the working group, he should bring a strong feeling of authority, and makes his students feel a definite sense of trust. And the leader should be kind to his fellow members. If a leader is too strict, his fellow members would be afraid to ask questions, and that will decrease the efficiency of their work.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 486,
+    "word_count": 86,
+    "token_length": 97
+   }
+  ]
+ }
+}

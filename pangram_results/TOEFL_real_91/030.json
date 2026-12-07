@@ -1,0 +1,33 @@
+{
+ "index": 30,
+ "sha256": "78effd7781a5d7cd35c13123fc1c90e6128d87cb98bc987b6f5541194a211c0d",
+ "words": 110,
+ "queried_at": "2026-12-07T14:38:13.697711+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "If I had a small amount of money, I would save it. The first reason is I grew up in a family that prided themselves on having money in the bank, so it is easy for me to save money. The second reason is if there was an emergency and you would need some money. If you saved it, you would be ok. However, if you did not save it, you could be in trouble. In addition, it is more important to save money and pay off your debts, rather than waste your money on something useless. So for these two reasons, I would save a small amount of money.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.233647116052996e-40,
+  "fraction_ai_assisted": 2.7998699333761306e-30,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "If I had a small amount of money, I would save it. The first reason is I grew up in a family that prided themselves on having money in the bank, so it is easy for me to save money. The second reason is if there was an emergency and you would need some money. If you saved it, you would be ok. However, if you did not save it, you could be in trouble. In addition, it is more important to save money and pay off your debts, rather than waste your money on something useless. So for these two reasons, I would save a small amount of money.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.3999349666880653e-30,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 537,
+    "word_count": 110,
+    "token_length": 126
+   }
+  ]
+ }
+}

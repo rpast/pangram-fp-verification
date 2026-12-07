@@ -1,0 +1,33 @@
+{
+ "index": 10,
+ "sha256": "af8c22f0cc2c20b551a71863bfc33e422baae2c99f451d07ec2d468096244e79",
+ "words": 259,
+ "queried_at": "2026-12-07T14:42:09.967972+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Reflecting on my life, I can pinpoint numerous instances where someone has gone the extra mile to make me happy. However, one particular memory stands out: the surprise birthday party my friends threw for me last year. As a generally introverted person with only a small circle of acquaintances, I had never expected anything like this.\n\nThe party itself was a blast, and I had a great time. But what really made an impact on me was the fact that my friends had gone through so much trouble to organize it. They had arranged everything from the decorations and cake to the music playlist, and had even pooled their resources to buy me a thoughtful gift.\n\nThis act of kindness left me feeling an overwhelming sense of gratitude towards my friends. It showed me that even in a world that can be so cold and indifferent, there are still people who care deeply about others. It also motivated me to be more appreciative of the people in my life and to work harder at forming deeper connections with them.\n\nFinally, this experience taught me the importance of going out of one's way to make others feel valued and appreciated. Since then, I have tried my best to spread happiness and positivity wherever I go, and to make everyone around me feel seen and heard. I believe that this attitude has not only made me a happier person, but has also helped me build stronger relationships with the people in my life, which is something that I will always cherish.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 4.8774195226071085e-37,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "Reflecting on my life, I can pinpoint numerous instances where someone has gone the extra mile to make me happy. However, one particular memory stands out: the surprise birthday party my friends threw for me last year. As a generally introverted person with only a small circle of acquaintances, I had never expected anything like this.\nThe party itself was a blast, and I had a great time. But what really made an impact on me was the fact that my friends had gone through so much trouble to organize it. They had arranged everything from the decorations and cake to the music playlist, and had even pooled their resources to buy me a thoughtful gift.\nThis act of kindness left me feeling an overwhelming sense of gratitude towards my friends. It showed me that even in a world that can be so cold and indifferent, there are still people who care deeply about others. It also motivated me to be more appreciative of the people in my life and to work harder at forming deeper connections with them.\nFinally, this experience taught me the importance of going out of one's way to make others feel valued and appreciated. Since then, I have tried my best to spread happiness and positivity wherever I go, and to make everyone around me feel seen and heard. I believe that this attitude has not only made me a happier person, but has also helped me build stronger relationships with the people in my life, which is something that I will always cherish.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1448,
+    "word_count": 260,
+    "token_length": 291
+   }
+  ]
+ }
+}

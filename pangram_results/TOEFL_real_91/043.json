@@ -1,0 +1,33 @@
+{
+ "index": 43,
+ "sha256": "c7704560833b8790fee766e5df55e382c560a8db0fc97ffd6798d113d05fae13",
+ "words": 136,
+ "queried_at": "2026-12-07T14:38:57.669168+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I think it's a really terrible idea to tell employees that they can't use their phones during working hours. First of all, our personal phones are the only way for us to hear about emergencies affecting our loved ones.  And this is something we want to hear about as soon as humanly possible.  You know, if a worker feels nervous about being out of touch with his loved ones during the day, he might actually start looking around for a job that lets him use his phone and this would be really bad for business. Secondly, I think personal phones can maybe improve our morale at work.  We can relieve our stress by making a quick phone call or looking at a social media post.  And if we feel happier we'll probably performer a lot better.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.1019476964872256e-44,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I think it's a really terrible idea to tell employees that they can't use their phones during working hours. First of all, our personal phones are the only way for us to hear about emergencies affecting our loved ones.  And this is something we want to hear about as soon as humanly possible.  You know, if a worker feels nervous about being out of touch with his loved ones during the day, he might actually start looking around for a job that lets him use his phone and this would be really bad for business. Secondly, I think personal phones can maybe improve our morale at work.  We can relieve our stress by making a quick phone call or looking at a social media post.  And if we feel happier we'll probably performer a lot better.",
+    "label": "Human Written",
+    "ai_assistance_score": 2.1019476964872256e-44,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 736,
+    "word_count": 139,
+    "token_length": 155
+   }
+  ]
+ }
+}

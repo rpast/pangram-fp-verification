@@ -1,0 +1,33 @@
+{
+ "index": 37,
+ "sha256": "4f18f654f17fc8f156212f2f0638d3d5a8e381b1231af5c16dc344a4e217b34f",
+ "words": 103,
+ "queried_at": "2026-12-07T14:38:36.379915+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I totally agree. First of all, classes are for everybody, you learn common things that everyone need to know in class, but they might not suit your special situation. And more importantly, the things taught in class are really limited, the teachers only give you a head start, they teach you how to learn by yourself. But the wisdom of the universe rests in our daily life. You can learn from books, from museums, from work, from the communication with other people. Those are the thing you actually need in your real life, and there's no way you can find them in textbooks.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.4532277266845696e-24,
+  "fraction_ai_assisted": 1.2596438536575402e-30,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I totally agree. First of all, classes are for everybody, you learn common things that everyone need to know in class, but they might not suit your special situation. And more importantly, the things taught in class are really limited, the teachers only give you a head start, they teach you how to learn by yourself. But the wisdom of the universe rests in our daily life. You can learn from books, from museums, from work, from the communication with other people. Those are the thing you actually need in your real life, and there's no way you can find them in textbooks.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.4532283183302485e-24,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 574,
+    "word_count": 104,
+    "token_length": 120
+   }
+  ]
+ }
+}

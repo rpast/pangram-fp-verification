@@ -1,0 +1,33 @@
+{
+ "index": 5,
+ "sha256": "ac297d62f4bdc650136a8c21a38549901982bec647dd4c2a18d517f42f8d8a43",
+ "words": 207,
+ "queried_at": "2026-12-07T14:41:48.848501+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Throughout my childhood, I was a shy and introverted individual who struggled with socializing and making new friends. This changed during my sophomore year of high school when I decided to run for class president.\n\nAt first, I was hesitant to put myself out there and campaign in front of my peers. However, as I became more involved in the process, I gained confidence in my abilities and found myself becoming more outgoing.\n\nThe experience of running for class president taught me a lot about leadership, teamwork, and communication. I learned how to work with others to develop ideas and strategies for improving our school and gained a sense of responsibility for the well-being of my classmates.\n\nMost importantly, though, the experience helped me to see myself in a new light. I realized that even though I had always considered myself a shy and introverted person, I was capable of stepping out of my comfort zone and taking on new challenges.\n\nSince then, I have continued to push myself outside of my comfort zone and have become more confident in my ability to lead and engage with others. This experience sparked a period of personal growth that has helped me to better understand both myself and others.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "Throughout my childhood, I was a shy and introverted individual who struggled with socializing and making new friends. This changed during my sophomore year of high school when I decided to run for class president.\nAt first, I was hesitant to put myself out there and campaign in front of my peers. However, as I became more involved in the process, I gained confidence in my abilities and found myself becoming more outgoing.\nThe experience of running for class president taught me a lot about leadership, teamwork, and communication. I learned how to work with others to develop ideas and strategies for improving our school and gained a sense of responsibility for the well-being of my classmates.\nMost importantly, though, the experience helped me to see myself in a new light. I realized that even though I had always considered myself a shy and introverted person, I was capable of stepping out of my comfort zone and taking on new challenges.\nSince then, I have continued to push myself outside of my comfort zone and have become more confident in my ability to lead and engage with others. This experience sparked a period of personal growth that has helped me to better understand both myself and others.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1213,
+    "word_count": 208,
+    "token_length": 235
+   }
+  ]
+ }
+}

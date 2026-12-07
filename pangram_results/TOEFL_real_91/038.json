@@ -1,0 +1,33 @@
+{
+ "index": 38,
+ "sha256": "164a0f623f8c74801e54e66cb562010fb3fb78b44b806f74ef53932de9a93f1d",
+ "words": 101,
+ "queried_at": "2026-12-07T14:38:41.749526+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "When choosing a restaurant, the thing I consider the most important is its hygiene condition. First of all the restaurant should be clean, so that you can have your dinner in a good mood. And more importantly the food have to be safe because you don't want to get sick after dinner. And of course, the taste of food is very important too. Now there are excellent website where you can look up the restaurants and see other people's comment on them, they may even recommend some good food that you should try. Those are two features I care about most.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.802596928649634e-45,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "When choosing a restaurant, the thing I consider the most important is its hygiene condition. First of all the restaurant should be clean, so that you can have your dinner in a good mood. And more importantly the food have to be safe because you don't want to get sick after dinner. And of course, the taste of food is very important too. Now there are excellent website where you can look up the restaurants and see other people's comment on them, they may even recommend some good food that you should try. Those are two features I care about most.",
+    "label": "Human Written",
+    "ai_assistance_score": 2.802596928649634e-45,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 550,
+    "word_count": 103,
+    "token_length": 113
+   }
+  ]
+ }
+}

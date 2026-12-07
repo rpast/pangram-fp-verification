@@ -1,0 +1,93 @@
+{
+ "index": 4,
+ "sha256": "c864864876970edaa91caa7a1d366d6f4c3a235746a1a8ad22995c9a47c4d1d1",
+ "words": 405,
+ "queried_at": "2026-12-07T14:41:45.428247+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "As I sit down to reflect on something for which I am thankful, my mind immediately goes to Ms. Johnson, my high school English teacher. While it might not be surprising to feel grateful to a teacher, what makes my gratitude for Ms. Johnson so surprising is the fact that we had a rocky start to our relationship.\n\nI'll admit that I wasn't always the best student in Ms. Johnson's class. I often talked out of turn, didn't do my homework, and generally didn't give her the respect she deserved. I'm not proud of how I acted, but at the time, I didn't see any problem with it. Ms. Johnson, however, saw things differently. She tried to reach out to me, offered help with assignments, and tried to engage me in class discussions, but I remained stubborn and uninterested.\n\nThen something unexpected happened. One day, I was having a particularly tough day. Things were rough at home, and I didn't want to be at school. I was distracted and couldn't focus on anything. Ms. Johnson noticed my mood and asked me if everything was okay. Instead of brushing her off like I usually did, I opened up to her about what was going on. To my surprise, she listened patiently, offered words of comfort, and gave me a hug. It might sound simple, but that moment meant the world to me.\n\nFrom that moment on, things were different between us. I started to see Ms. Johnson not just as a teacher, but as a person who cared about me as an individual. I started to take her class more seriously and put in more effort to show her that I appreciated her efforts. I even started to enjoy the class and the discussions we had. Ms. Johnson's kindness had a ripple effect on my attitude and motivation both in and out of the classroom.\n\nLooking back on that time, I am grateful for Ms. Johnson's patience, understanding, and compassion. Her actions showed me that even when things seem impossible, there is always someone who cares and is willing to listen. Her kindness made me want to be a better student and, more importantly, a better person. I hope to pay her kindness forward by being there for others who need a listening ear or a kind word. Thanks to Ms. Johnson, I now believe that small actions can make a big impact on someone's life.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 4.319457190344226e-25,
+  "fraction_human": 9.42337851931353e-17,
+  "num_ai_segments": 7,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "As I sit down to reflect on something for which I am thankful, my mind immediately goes to Ms. Johnson, my high school English teacher. While it might not be surprising to feel grateful to a teacher, what makes my gratitude for Ms. Johnson so surprising is the fact that we had a rocky start to our relationship.\nI'll admit that I wasn't always the best student in Ms. Johnson's class. I often talked out of turn, didn't do my homework, and generally didn't give her the respect she deserved. I'm not proud of how I acted, but at the time, I didn't see any problem with it.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 573,
+    "word_count": 115,
+    "token_length": 130
+   },
+   {
+    "text": " Ms.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "Medium",
+    "start_index": 573,
+    "end_index": 577,
+    "word_count": 1,
+    "token_length": 2
+   },
+   {
+    "text": " Johnson, however, saw things differently. She tried to reach out to me, offered help with assignments, and tried to engage me in class discussions, but I remained stubborn and uninterested.\nThen something unexpected happened. One day, I was having a particularly tough day. Things were rough at home, and I didn't want to be at school. I was distracted and couldn't focus on anything.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 577,
+    "end_index": 962,
+    "word_count": 66,
+    "token_length": 80
+   },
+   {
+    "text": " Ms.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "Medium",
+    "start_index": 962,
+    "end_index": 966,
+    "word_count": 1,
+    "token_length": 2
+   },
+   {
+    "text": " Johnson noticed my mood and asked me if everything was okay. Instead of brushing her off like I usually did, I opened up to her about what was going on. To my surprise, she listened patiently, offered words of comfort, and gave me a hug. It might sound simple, but that moment meant the world to me.\nFrom that moment on, things were different between us. I started to see Ms. Johnson not just as a teacher, but as a person who cared about me as an individual. I started to take her class more seriously and put in more effort to show her that I appreciated her efforts. I even started to enjoy the class and the discussions we had.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 966,
+    "end_index": 1598,
+    "word_count": 121,
+    "token_length": 138
+   },
+   {
+    "text": " Ms.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "Medium",
+    "start_index": 1598,
+    "end_index": 1602,
+    "word_count": 1,
+    "token_length": 2
+   },
+   {
+    "text": " Johnson's kindness had a ripple effect on my attitude and motivation both in and out of the classroom.\nLooking back on that time, I am grateful for Ms. Johnson's patience, understanding, and compassion. Her actions showed me that even when things seem impossible, there is always someone who cares and is willing to listen. Her kindness made me want to be a better student and, more importantly, a better person. I hope to pay her kindness forward by being there for others who need a listening ear or a kind word. Thanks to Ms. Johnson, I now believe that small actions can make a big impact on someone's life.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 1602,
+    "end_index": 2214,
+    "word_count": 112,
+    "token_length": 127
+   }
+  ]
+ }
+}

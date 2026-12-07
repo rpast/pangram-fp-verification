@@ -1,0 +1,33 @@
+{
+ "index": 15,
+ "sha256": "e79e9c9e4227cca855c6d52e73402ff60f6c439fb4715a74a75ca1e17c96327e",
+ "words": 104,
+ "queried_at": "2026-12-07T14:37:22.887242+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I definitely prefer to study in a big city. The most common reason for us to study is to find a good job, and there are much more job opportunities in big cities than the small town. If I study in the big cities, I can do a part time job while studying, and seize the opportunity to work there after I graduate from university. In addition, the big city can provide us a plenty of internship opportunities to me. Moreover, jobs in big cities can offer more decent salary. So that's why I think big city is more attractive for me to study.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I definitely prefer to study in a big city. The most common reason for us to study is to find a good job, and there are much more job opportunities in big cities than the small town. If I study in the big cities, I can do a part time job while studying, and seize the opportunity to work there after I graduate from university. In addition, the big city can provide us a plenty of internship opportunities to me. Moreover, jobs in big cities can offer more decent salary. So that's why I think big city is more attractive for me to study.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 538,
+    "word_count": 105,
+    "token_length": 117
+   }
+  ]
+ }
+}

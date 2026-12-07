@@ -1,0 +1,33 @@
+{
+ "index": 9,
+ "sha256": "2b28de8c18eff2053280f4d05d2c8e17e224e092777293337cf1ce29fb76258a",
+ "words": 324,
+ "queried_at": "2026-12-07T14:42:04.545915+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "As a high school student, I was heavily involved in volunteer work. I spent countless hours serving meals at homeless shelters, reading to children at hospitals, and participating in clean-up events in my community. While I initially joined these activities to earn service hours, they quickly became an integral part of my life. However, it wasn't until a specific event that I truly understood the impact my volunteer work was having on my personal growth.\n\nOne summer, I participated in a week-long service trip to a small town heavily impacted by poverty. It was the first time I had traveled outside of my comfortable suburb and witnessed the reality of economic inequality. As I painted and repaired rundown homes, I spoke with the residents and heard their stories of struggle and hardship. It was a humbling experience that made me realize the privilege I had always taken for granted.\n\nOne resident, in particular, left a lasting impression on me. His name was Mr. Johnson, an elderly man whose home had been damaged by a recent storm. As we worked on repairing his house, I listened to his stories of growing up during the Civil Rights Movement and overcoming racial discrimination. His resilience and determination inspired me, and I realized that my volunteer work was not just about serving others but also learning from them.\n\nThis trip sparked a period of personal growth and a new understanding of myself and others. I learned the value of stepping out of my comfort zone and experiencing different perspectives. I began to question my biases and assumptions and developed a newfound appreciation for diversity.\n\nMoreover, this experience has shaped my future goals. I plan to pursue a career in public service, where I can continue to serve and learn from those around me. Overall, this trip has taught me that the most meaningful accomplishments come not from what I do for myself but what I do for others.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 5.855734529126992e-27,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "As a high school student, I was heavily involved in volunteer work. I spent countless hours serving meals at homeless shelters, reading to children at hospitals, and participating in clean-up events in my community. While I initially joined these activities to earn service hours, they quickly became an integral part of my life. However, it wasn't until a specific event that I truly understood the impact my volunteer work was having on my personal growth.\nOne summer, I participated in a week-long service trip to a small town heavily impacted by poverty. It was the first time I had traveled outside of my comfortable suburb and witnessed the reality of economic inequality. As I painted and repaired rundown homes, I spoke with the residents and heard their stories of struggle and hardship. It was a humbling experience that made me realize the privilege I had always taken for granted.\nOne resident, in particular, left a lasting impression on me. His name was Mr. Johnson, an elderly man whose home had been damaged by a recent storm. As we worked on repairing his house, I listened to his stories of growing up during the Civil Rights Movement and overcoming racial discrimination. His resilience and determination inspired me, and I realized that my volunteer work was not just about serving others but also learning from them.\nThis trip sparked a period of personal growth and a new understanding of myself and others. I learned the value of stepping out of my comfort zone and experiencing different perspectives. I began to question my biases and assumptions and developed a newfound appreciation for diversity.\nMoreover, this experience has shaped my future goals. I plan to pursue a career in public service, where I can continue to serve and learn from those around me. Overall, this trip has taught me that the most meaningful accomplishments come not from what I do for myself but what I do for others.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1920,
+    "word_count": 327,
+    "token_length": 365
+   }
+  ]
+ }
+}

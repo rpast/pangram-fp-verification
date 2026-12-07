@@ -1,0 +1,33 @@
+{
+ "index": 47,
+ "sha256": "4ccda46523e8396afedbb61ecce55393327df765ccde89bf85333f739d225e85",
+ "words": 105,
+ "queried_at": "2026-12-07T14:39:09.169127+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I believe that it takes a long time to know a person. I'm not denying that the first impression plays an important role in how you feel about a person. But you must admit that time has the power to change it. People can be a lot different once you get to know them well. I didn't like my current girlfriend when we first met. It was at a party and she was sitting in a corner minding her own business, I saw someone trying to talk to her, she replied briefly and walked away. But now I know she's just not comfortable around strangers.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I believe that it takes a long time to know a person. I'm not denying that the first impression plays an important role in how you feel about a person. But you must admit that time has the power to change it. People can be a lot different once you get to know them well. I didn't like my current girlfriend when we first met. It was at a party and she was sitting in a corner minding her own business, I saw someone trying to talk to her, she replied briefly and walked away. But now I know she's just not comfortable around strangers.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 535,
+    "word_count": 108,
+    "token_length": 118
+   }
+  ]
+ }
+}

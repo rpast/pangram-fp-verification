@@ -1,0 +1,33 @@
+{
+ "index": 42,
+ "sha256": "bb8c395712de2d18552260649e72a46d9075d2c8a3503550b0b5bc3aec027bcf",
+ "words": 102,
+ "queried_at": "2026-12-07T14:38:54.187928+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I think one of the most important effects of the internet is that it can help us understand the world better, and communicate with the world in a way that nothing else can achieve. It helps me to become a more successful person. When I was selecting which university and which major to take after I graduated from the high school, the internet gave me a lot of useful information about the future of some of my prospective professions. I even talked with several people in those particular professions and got their opinions about it. And I think it is really helpful. ",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 3.9869743906969695e-41,
+  "fraction_ai_assisted": 3.553692905527736e-42,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I think one of the most important effects of the internet is that it can help us understand the world better, and communicate with the world in a way that nothing else can achieve. It helps me to become a more successful person. When I was selecting which university and which major to take after I graduated from the high school, the internet gave me a lot of useful information about the future of some of my prospective professions. I even talked with several people in those particular professions and got their opinions about it. And I think it is really helpful.",
+    "label": "Human Written",
+    "ai_assistance_score": 4.164518906126924e-41,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 568,
+    "word_count": 102,
+    "token_length": 109
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+
+=== TOEFL_real_91: responses 91/91, unique texts 90, model version(s): ['4.1']
+  labels: {'Human': 91}
+  duplicate essays [46, 51]: identical predictions
+  strict (!= Human)    FPR: 0/91 = 0.0%  95% CI [0.0%, 4.0%]  one-sided 95% upper 3.2%   | unique: 0/90 = 0.0%
+  lenient (== AI)      FPR: 0/91 = 0.0%  95% CI [0.0%, 4.0%]  one-sided 95% upper 3.2%   | unique: 0/90 = 0.0%
+  fraction_ai > 0.5    FPR: 0/91 = 0.0%  95% CI [0.0%, 4.0%]  one-sided 95% upper 3.2%   | unique: 0/90 = 0.0%
+  flagged essays (number, label, fraction_ai): none
+  max fraction_ai: 1.45e-24
+
+=== CollegeEssay_gpt3_31: responses 14/31, unique texts 14, model version(s): ['4.1']
+  !! MISSING responses for essay numbers (1-based): [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  labels: {'AI': 14}
+  strict (!= Human)    flag rate (want high): 14/14 = 100.0%  95% CI [76.8%, 100.0%]  one-sided 95% upper 100.0%   | unique: 14/14 = 100.0%
+  lenient (== AI)      flag rate (want high): 14/14 = 100.0%  95% CI [76.8%, 100.0%]  one-sided 95% upper 100.0%   | unique: 14/14 = 100.0%
+  fraction_ai > 0.5    flag rate (want high): 14/14 = 100.0%  95% CI [76.8%, 100.0%]  one-sided 95% upper 100.0%   | unique: 14/14 = 100.0%

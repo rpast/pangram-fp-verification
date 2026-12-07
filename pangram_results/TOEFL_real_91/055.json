@@ -1,0 +1,33 @@
+{
+ "index": 55,
+ "sha256": "8460fc463d571b5b007f46697d318a146847c0f761cccc8033400aade82aaa04",
+ "words": 88,
+ "queried_at": "2026-12-07T14:39:36.189002+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "As far as I am concerned, television is the most important invention of the last 100 years. First, from the news broadcasting in the television, we can know what is happening in the outside world even without stepping out our living room with television in it. And second, watching television with family members after supper is a good way to relax after a hard day's work. What's more, its visual effect makes people feel less stressed and has a great influence on the way people think and talk. ",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "As far as I am concerned, television is the most important invention of the last 100 years. First, from the news broadcasting in the television, we can know what is happening in the outside world even without stepping out our living room with television in it. And second, watching television with family members after supper is a good way to relax after a hard day's work. What's more, its visual effect makes people feel less stressed and has a great influence on the way people think and talk.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 496,
+    "word_count": 90,
+    "token_length": 102
+   }
+  ]
+ }
+}

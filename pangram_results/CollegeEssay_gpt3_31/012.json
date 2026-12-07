@@ -1,0 +1,33 @@
+{
+ "index": 12,
+ "sha256": "eda644062e9d64f04ad43ac29aadaac3c350ad7233790924e5a5fd75c53d2cb3",
+ "words": 261,
+ "queried_at": "2026-12-07T14:42:15.571889+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "When I was a sophomore in high school, I was incredibly passionate about track and field. I trained tirelessly, pushing my body to its limits day in and day out. However, during the first meet of the season, I injured my ankle while running hurdles, and I was sidelined for several weeks.\n\nAt first, I was devastated. Track was the most important thing in my life at that point, and I couldn't imagine not being able to compete for an entire season. I felt like I had let down my teammates and coaches, and I was worried that I would never be as good as I had been before the injury.\n\nHowever, as I started to recover, I began to see the injury as an opportunity to grow and learn. I spent hours researching injury prevention and rehabilitation techniques, and I worked closely with our team's physical therapist to develop a plan to strengthen my ankle and prevent further injuries.\n\nThrough this experience, I learned the importance of resilience and determination. I realized that setbacks and challenges are inevitable, but they don't have to derail us completely. Instead, we can use them as opportunities to learn, grow, and become stronger.\n\nUltimately, my injury ended up being a blessing in disguise. When I returned to competition, I was faster, stronger, and more focused than ever before. I went on to set personal records and help lead our team to a state championship. Looking back, I am grateful for the challenge I faced and the lessons it taught me about perseverance and grit.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 8.614586105430148e-33,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "When I was a sophomore in high school, I was incredibly passionate about track and field. I trained tirelessly, pushing my body to its limits day in and day out. However, during the first meet of the season, I injured my ankle while running hurdles, and I was sidelined for several weeks.\nAt first, I was devastated. Track was the most important thing in my life at that point, and I couldn't imagine not being able to compete for an entire season. I felt like I had let down my teammates and coaches, and I was worried that I would never be as good as I had been before the injury.\nHowever, as I started to recover, I began to see the injury as an opportunity to grow and learn. I spent hours researching injury prevention and rehabilitation techniques, and I worked closely with our team's physical therapist to develop a plan to strengthen my ankle and prevent further injuries.\nThrough this experience, I learned the importance of resilience and determination. I realized that setbacks and challenges are inevitable, but they don't have to derail us completely. Instead, we can use them as opportunities to learn, grow, and become stronger.\nUltimately, my injury ended up being a blessing in disguise. When I returned to competition, I was faster, stronger, and more focused than ever before. I went on to set personal records and help lead our team to a state championship. Looking back, I am grateful for the challenge I faced and the lessons it taught me about perseverance and grit.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1490,
+    "word_count": 264,
+    "token_length": 309
+   }
+  ]
+ }
+}

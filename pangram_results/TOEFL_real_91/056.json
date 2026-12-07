@@ -1,0 +1,33 @@
+{
+ "index": 56,
+ "sha256": "22126b1d015de47149c1d005af8da5d939468d68fb1415e130765db6d785b8fa",
+ "words": 148,
+ "queried_at": "2026-12-07T14:39:38.878375+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I think what makes a good friend is someone who is honest, supportive, and has a good sense of humor. I just look for someone who's honest to me no matter what. He should not tell stories behind my back; he should tell me my short-comings at my mouth, but never praises me in front of me. It is a well known saying that A FRIEND IN NEED IS A FRIEND INDEED. Therefore, a friend should stand by you in the hour of any sort of need. I just think that a good friend won't leave me if I'm in trouble. They can be my friends in sunshine and in shade, care for me even when the times are bad and even more when the times are great. Also, I'd love to spend more time with someone who can make me laugh and is fun to be around.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I think what makes a good friend is someone who is honest, supportive, and has a good sense of humor. I just look for someone who's honest to me no matter what. He should not tell stories behind my back; he should tell me my short-comings at my mouth, but never praises me in front of me. It is a well known saying that A FRIEND IN NEED IS A FRIEND INDEED. Therefore, a friend should stand by you in the hour of any sort of need. I just think that a good friend won't leave me if I'm in trouble. They can be my friends in sunshine and in shade, care for me even when the times are bad and even more when the times are great. Also, I'd love to spend more time with someone who can make me laugh and is fun to be around.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 718,
+    "word_count": 153,
+    "token_length": 178
+   }
+  ]
+ }
+}

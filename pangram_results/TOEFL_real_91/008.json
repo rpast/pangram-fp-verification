@@ -1,0 +1,33 @@
+{
+ "index": 8,
+ "sha256": "a21c9ca642f51731d14fff06ae0263972b66c83513ab8be102259b1b8bc0f92f",
+ "words": 85,
+ "queried_at": "2026-12-07T14:36:58.218998+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I am studying in a top university, which provides me with a platform to gain and enrich knowledge for my major. My major is business administration. In university, I have learned some related academic subjects, such as economics, management, e-commerce and so on. At the same time, I can do some internships in some business companies.All these can lay a solid foundation for my future career.What’s more, in university, I can make friends with some talented people who can give me a lot of inspiration.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.2868855275693173e-38,
+  "fraction_ai_assisted": 2.802596928649634e-45,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I am studying in a top university, which provides me with a platform to gain and enrich knowledge for my major. My major is business administration. In university, I have learned some related academic subjects, such as economics, management, e-commerce and so on. At the same time, I can do some internships in some business companies.All these can lay a solid foundation for my future career.What’s more, in university, I can make friends with some talented people who can give me a lot of inspiration.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.2868855275693173e-38,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 503,
+    "word_count": 89,
+    "token_length": 103
+   }
+  ]
+ }
+}

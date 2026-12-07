@@ -1,0 +1,33 @@
+{
+ "index": 65,
+ "sha256": "626f37061d12cdadd5d7248e6a588e89b2879f7560fd4c0cf020b9d3930a03f9",
+ "words": 95,
+ "queried_at": "2026-12-07T14:40:12.046422+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "For one thing it is what I've always wanted to do since I was a little kid and I've spend each hour of mine getting prepared to be one. I've learned to communicate with my team members and find out what they are best at, I've learn to cherish my mistakes and try to do better in the next time. I think I really like it. And plus, I am a sociable person, I've found myself quite good at dealing with all kinds of relationships, which clearly is a good quality for being a leader.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 3.5116539515979916e-42,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "For one thing it is what I've always wanted to do since I was a little kid and I've spend each hour of mine getting prepared to be one. I've learned to communicate with my team members and find out what they are best at, I've learn to cherish my mistakes and try to do better in the next time. I think I really like it. And plus, I am a sociable person, I've found myself quite good at dealing with all kinds of relationships, which clearly is a good quality for being a leader.",
+    "label": "Human Written",
+    "ai_assistance_score": 3.5116539515979916e-42,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 478,
+    "word_count": 100,
+    "token_length": 110
+   }
+  ]
+ }
+}

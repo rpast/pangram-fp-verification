@@ -1,0 +1,33 @@
+{
+ "index": 8,
+ "sha256": "064bfe00b03d02212cd1ef8fde34283f54c29e611a93847cf4ca832f9ff4daeb",
+ "words": 375,
+ "queried_at": "2026-12-07T14:41:59.649471+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "The impact that one person can have on another can be immeasurable, and for me, that person was my high school English teacher. She was the type of teacher who would spend extra time after class to help her students, who would engage in discussions about literature and life, and who would always have a smile on her face. But what surprised me the most was what she did outside of the classroom.\n\nOne day, after school, she came up to me and handed me a book. It was the first book of a series that I had never heard of before. She told me that she thought I would really enjoy it and that she had purchased the whole series for me. I was surprised, to say the least. I had never received a gift from a teacher before, especially one that was so thoughtful.\n\nAs I started to read the book, I realized that my teacher had not only given me a gift, but she had also given me the gift of reading. I had never been much of a reader before, but this book changed everything. I became consumed with the story, and as soon as I finished the first book, I immediately picked up the second. I read through the series in record time, and as I finished the last page, I felt a sense of gratitude towards my teacher that I had never felt before.\n\nThis experience not only sparked a love of reading in me, but it also motivated me to be a better student. I wanted to show my teacher that her gift had not gone unnoticed and that I was grateful for her kindness. In the years that followed, I worked hard in all of my classes, and I even went on to pursue a degree in English.\n\nLooking back on this experience, I realize that it was not just about the book or the gesture, but about the impact that my teacher had on me. Her kindness and thoughtfulness not only made me happy, but it motivated me to be better and to strive for excellence. I will never forget the impact she had on my life, and I will always be grateful for her kindness.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 3.572233485509218e-39,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "The impact that one person can have on another can be immeasurable, and for me, that person was my high school English teacher. She was the type of teacher who would spend extra time after class to help her students, who would engage in discussions about literature and life, and who would always have a smile on her face. But what surprised me the most was what she did outside of the classroom.\nOne day, after school, she came up to me and handed me a book. It was the first book of a series that I had never heard of before. She told me that she thought I would really enjoy it and that she had purchased the whole series for me. I was surprised, to say the least. I had never received a gift from a teacher before, especially one that was so thoughtful.\nAs I started to read the book, I realized that my teacher had not only given me a gift, but she had also given me the gift of reading. I had never been much of a reader before, but this book changed everything. I became consumed with the story, and as soon as I finished the first book, I immediately picked up the second. I read through the series in record time, and as I finished the last page, I felt a sense of gratitude towards my teacher that I had never felt before.\nThis experience not only sparked a love of reading in me, but it also motivated me to be a better student. I wanted to show my teacher that her gift had not gone unnoticed and that I was grateful for her kindness. In the years that followed, I worked hard in all of my classes, and I even went on to pursue a degree in English.\nLooking back on this experience, I realize that it was not just about the book or the gesture, but about the impact that my teacher had on me. Her kindness and thoughtfulness not only made me happy, but it motivated me to be better and to strive for excellence. I will never forget the impact she had on my life, and I will always be grateful for her kindness.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1921,
+    "word_count": 375,
+    "token_length": 420
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 13,
+ "sha256": "0b6ff90af783d9b499539ac9a1745c5d3cd75e5fa975896485f57fb0529c84d4",
+ "words": 93,
+ "queried_at": "2026-12-07T14:37:15.147306+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I want to read biography books, because although we'd love to say that the society is changing and developing, human nature never changes much. And the biography books help me understand the nature behind the more visible events. I may encounter the same problems in the future and I'd like to know how others deal with them. And everyone is trying to present a more glamorous version of the self and it creates lots of illusions. Biography is a kind of way to break down these illusions and offers the truth about humanity.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I want to read biography books, because although we'd love to say that the society is changing and developing, human nature never changes much. And the biography books help me understand the nature behind the more visible events. I may encounter the same problems in the future and I'd like to know how others deal with them. And everyone is trying to present a more glamorous version of the self and it creates lots of illusions. Biography is a kind of way to break down these illusions and offers the truth about humanity.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 524,
+    "word_count": 95,
+    "token_length": 105
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 3,
+ "sha256": "7e6179fc8f84751348db264216446bd7259a83a115f55e253e29915f8efa6a17",
+ "words": 117,
+ "queried_at": "2026-12-07T14:36:40.640957+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Personally, I would like to say that the school which is very impressive to me is Beijing University. It is one of the most famous universities in China. There are a couple of reasons to name. The first reason I wanna say is it’s beautiful, when I’m free, I can walk in the woods, smell the grass and flowers, listen to the birds singing, all of these make me feel relaxed. The second reason is there are a lot of foreigners, so I can make friends with them, we can have a get together, we discuss, we talk, we laugh, all of these make my life funny. So that’s why Beijing University is very impressive to me.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Personally, I would like to say that the school which is very impressive to me is Beijing University. It is one of the most famous universities in China. There are a couple of reasons to name. The first reason I wanna say is it’s beautiful, when I’m free, I can walk in the woods, smell the grass and flowers, listen to the birds singing, all of these make me feel relaxed. The second reason is there are a lot of foreigners, so I can make friends with them, we can have a get together, we discuss, we talk, we laugh, all of these make my life funny. So that’s why Beijing University is very impressive to me.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 609,
+    "word_count": 120,
+    "token_length": 139
+   }
+  ]
+ }
+}

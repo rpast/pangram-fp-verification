@@ -1,0 +1,33 @@
+{
+ "index": 34,
+ "sha256": "251dbafa82ee8ba8cef31d045cfd2a125353741597b0c049a1348c178c603613",
+ "words": 96,
+ "queried_at": "2026-12-07T14:38:27.880278+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I prefer to live with roommates. First of all, I will not feel lonely when I live with my roommates. I prefer to chat with my roommates before some important tests. It makes me feel relaxed and always helps me get a good grade on exams. Second, we can help each other when someone runs into something bad. For example, I got a bad cold last week and I had to stay in dormitory. Thanks to my roommate, Ben, he helped me take notes on class and brought some medicine for me. I was really appreciated.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 9.163186600510674e-28,
+  "fraction_ai_assisted": 2.046627733260741e-28,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I prefer to live with roommates. First of all, I will not feel lonely when I live with my roommates. I prefer to chat with my roommates before some important tests. It makes me feel relaxed and always helps me get a good grade on exams. Second, we can help each other when someone runs into something bad. For example, I got a bad cold last week and I had to stay in dormitory. Thanks to my roommate, Ben, he helped me take notes on class and brought some medicine for me. I was really appreciated.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.0186499624546694e-27,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 498,
+    "word_count": 96,
+    "token_length": 114
+   }
+  ]
+ }
+}

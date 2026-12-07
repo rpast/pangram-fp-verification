@@ -1,0 +1,33 @@
+{
+ "index": 39,
+ "sha256": "702b7d4940a2ba337b1fdf1a7299bcd32df2f9d89fa775627d8ac51e9d3a656c",
+ "words": 130,
+ "queried_at": "2026-12-07T14:38:45.194958+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I would choose health and nutrition classes for two main reasons. First, I deal with nutrition every single day. When I am trying to make healthy choices for my body, I am sometimes uncertain about what the best foods are the most nutritious. A health and nutrition class would surely ease that trouble and help me make choices that are good for my body. Second, I am not very interested in sciences, so I don’t think an energy and environment or solar system class would be very intriguing to me. I would rather take classes that excite me rather than the class I was totally disinterested. So, for these two reasons, I would choose to take a health and nutrition class, rather than energy and environment, or solar system course.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I would choose health and nutrition classes for two main reasons. First, I deal with nutrition every single day. When I am trying to make healthy choices for my body, I am sometimes uncertain about what the best foods are the most nutritious. A health and nutrition class would surely ease that trouble and help me make choices that are good for my body. Second, I am not very interested in sciences, so I don’t think an energy and environment or solar system class would be very intriguing to me. I would rather take classes that excite me rather than the class I was totally disinterested. So, for these two reasons, I would choose to take a health and nutrition class, rather than energy and environment, or solar system course.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 731,
+    "word_count": 131,
+    "token_length": 151
+   }
+  ]
+ }
+}

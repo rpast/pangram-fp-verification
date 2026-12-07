@@ -1,0 +1,33 @@
+{
+ "index": 81,
+ "sha256": "043695860a24daa1cb372bd5adaf336263723526e3a4c3707a59221adea44545",
+ "words": 117,
+ "queried_at": "2026-12-07T14:41:02.956614+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "To me, I prefer eating at restaurants over eating at food stands for two main reasons (or I prefer to eat at restaurants for two main reasons). The first reason is I grew up dinning in restaurants, so I am accustomed to eating in them. Actually, I cannot remember the last time I ate at a food stand. Plus, eating in a nice building is much more comfortable compared to eating outside. The second reason is there is a better food selection. I can have more choices and my food is cooked better, because they have a proper cooking system. Therefore, these reasons are why I prefer to eat at a restaurant rather than a food stand.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 8.84359460835392e-42,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "To me, I prefer eating at restaurants over eating at food stands for two main reasons (or I prefer to eat at restaurants for two main reasons). The first reason is I grew up dinning in restaurants, so I am accustomed to eating in them. Actually, I cannot remember the last time I ate at a food stand. Plus, eating in a nice building is much more comfortable compared to eating outside. The second reason is there is a better food selection. I can have more choices and my food is cooked better, because they have a proper cooking system. Therefore, these reasons are why I prefer to eat at a restaurant rather than a food stand.",
+    "label": "Human Written",
+    "ai_assistance_score": 4.4224979534091227e-42,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 628,
+    "word_count": 117,
+    "token_length": 132
+   }
+  ]
+ }
+}

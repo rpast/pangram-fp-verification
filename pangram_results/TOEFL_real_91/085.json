@@ -1,0 +1,33 @@
+{
+ "index": 85,
+ "sha256": "5f2293cd99fa84553cc34217965d15cff36b1f7692e630019c53738fc4b233a1",
+ "words": 144,
+ "queried_at": "2026-12-07T14:41:15.779545+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I agree with the idea of giving children homework on a daily basis.  I feel this way for two reasons. First of all, I think that it will help children to retain what they learn for a much longer period of time.  The only real way for kids to absorb a lesson is to actually go home and repeat it as much as they possibly can.  And in the long run this kind of thing will lead to a lot more academic success. Secondly, I believe that homework can actually give children an opportunity to bond with their parents.  For example, I got a lot of daily homework when I was in elementary school. And I'd go home and do it with my mom and dad, and I'd ask them questions whenever I was having trouble. And in time we actually became really close.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 4.3922097278818203e-38,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I agree with the idea of giving children homework on a daily basis.  I feel this way for two reasons. First of all, I think that it will help children to retain what they learn for a much longer period of time.  The only real way for kids to absorb a lesson is to actually go home and repeat it as much as they possibly can.  And in the long run this kind of thing will lead to a lot more academic success. Secondly, I believe that homework can actually give children an opportunity to bond with their parents.  For example, I got a lot of daily homework when I was in elementary school. And I'd go home and do it with my mom and dad, and I'd ask them questions whenever I was having trouble. And in time we actually became really close.",
+    "label": "Human Written",
+    "ai_assistance_score": 4.3922097278818203e-38,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 737,
+    "word_count": 146,
+    "token_length": 163
+   }
+  ]
+ }
+}

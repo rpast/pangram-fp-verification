@@ -1,0 +1,33 @@
+{
+ "index": 7,
+ "sha256": "f5e80ac6d335e5571c9b917d05b7e7dba8e524e50a634b7233ef5621246e9394",
+ "words": 261,
+ "queried_at": "2026-12-07T14:41:57.006744+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "As a high school junior, I was excited to take on the challenge of running for student council president. I spent weeks preparing my campaign and speech, but unfortunately, things didn't go according to plan. On the day of the election, I woke up with a terrible case of the flu. My voice was hoarse and my head felt like it was going to explode. Nonetheless, I pressed on, thinking I could still win over voters with my ideas and energy.\n\nBut as I stumbled through my speech, I knew I was in trouble. The audience looked bored and uninterested, and some even laughed when I coughed. I realized then that I had made a mistake by not taking care of myself before the big day. I also learned that I had overestimated my abilities and underestimated my opponents.\n\nDespite my setback, I decided to stay positive and finish the campaign strong. I worked harder than ever to connect with my peers and make my case for why I would make a great leader. In the end, although I didn't win the presidency, I received a lot of support and encouragement for my efforts.\n\nLooking back, I realize that this experience taught me a valuable lesson about perseverance and humility. I learned that it's important to take care of myself and not let my ego get in the way of success. I also learned that setbacks can be opportunities for growth and self-reflection. Overall, I'm grateful for the experience, and I believe it will serve me well in college and beyond.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "As a high school junior, I was excited to take on the challenge of running for student council president. I spent weeks preparing my campaign and speech, but unfortunately, things didn't go according to plan. On the day of the election, I woke up with a terrible case of the flu. My voice was hoarse and my head felt like it was going to explode. Nonetheless, I pressed on, thinking I could still win over voters with my ideas and energy.\nBut as I stumbled through my speech, I knew I was in trouble. The audience looked bored and uninterested, and some even laughed when I coughed. I realized then that I had made a mistake by not taking care of myself before the big day. I also learned that I had overestimated my abilities and underestimated my opponents.\nDespite my setback, I decided to stay positive and finish the campaign strong. I worked harder than ever to connect with my peers and make my case for why I would make a great leader. In the end, although I didn't win the presidency, I received a lot of support and encouragement for my efforts.\nLooking back, I realize that this experience taught me a valuable lesson about perseverance and humility. I learned that it's important to take care of myself and not let my ego get in the way of success. I also learned that setbacks can be opportunities for growth and self-reflection. Overall, I'm grateful for the experience, and I believe it will serve me well in college and beyond.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1443,
+    "word_count": 266,
+    "token_length": 306
+   }
+  ]
+ }
+}

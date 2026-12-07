@@ -1,0 +1,33 @@
+{
+ "index": 17,
+ "sha256": "1d9884bf8f45980e3929fc5647f2da7cb6b9971e2f0cee15fd38251677d98c1c",
+ "words": 96,
+ "queried_at": "2026-12-07T14:37:28.982960+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "The thing I often take up in my leisure time is surfing the internet. The information on the internet can enable me to understand the world better. And it helps me to become a more successful person. When I was selecting which university and which major to take after I graduated from the high school, the internet gave me a lot of useful information about the future of some of my prospective professions. I even talked with several people in those particular professions and got their opinions about it. And I think it is really helpful.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.3854637916779466e-41,
+  "fraction_ai_assisted": 5.605193857299268e-45,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "The thing I often take up in my leisure time is surfing the internet. The information on the internet can enable me to understand the world better. And it helps me to become a more successful person. When I was selecting which university and which major to take after I graduated from the high school, the internet gave me a lot of useful information about the future of some of my prospective professions. I even talked with several people in those particular professions and got their opinions about it. And I think it is really helpful.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.3857440513708116e-41,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 539,
+    "word_count": 96,
+    "token_length": 104
+   }
+  ]
+ }
+}

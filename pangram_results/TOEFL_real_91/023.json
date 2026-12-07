@@ -1,0 +1,33 @@
+{
+ "index": 23,
+ "sha256": "10ffec519e3ed4b010f9c01caeeb056489f70f2cef55538ed6ab4c995f57c14c",
+ "words": 108,
+ "queried_at": "2026-12-07T14:37:47.711607+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I prefer to take several short vacations in a year. For one thing, the beauty of vacation rests on our excitement, the excitement to plan trips, to spend time with loved ones or so on. But too long a vacation will only gradually consume the excitement. And finally you will be boring, so the rest of the vacation will be totally wasted. And also, people need to release their stresses once in a while, you can't expect them to do that once a year, it's likely that they will snap at some point. So I don't think taking a long vacation once a year is a good choice.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I prefer to take several short vacations in a year. For one thing, the beauty of vacation rests on our excitement, the excitement to plan trips, to spend time with loved ones or so on. But too long a vacation will only gradually consume the excitement. And finally you will be boring, so the rest of the vacation will be totally wasted. And also, people need to release their stresses once in a while, you can't expect them to do that once a year, it's likely that they will snap at some point. So I don't think taking a long vacation once a year is a good choice.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 564,
+    "word_count": 111,
+    "token_length": 125
+   }
+  ]
+ }
+}

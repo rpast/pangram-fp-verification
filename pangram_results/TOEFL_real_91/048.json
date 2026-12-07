@@ -1,0 +1,33 @@
+{
+ "index": 48,
+ "sha256": "261562a6258b7aca03d2c0aa1a6ca918a86e5fdd17eb5153c045a857aa36c3bb",
+ "words": 130,
+ "queried_at": "2026-12-07T14:39:13.420050+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I think its a really fantastic idea to get surgery to change your appearance.  I feel this way for two reasons. First of all, it can make us feel a lot more self-confident.  If we really like our appearance we can feel a lot less shy when talking to people.  And it will be easier to interact and therefore we'll achieve more success in our personal and professional lives. Secondly, if we don't like the result of our surgery we can always change it back.  I mean, plastic surgery is really affordable these days, so if you get some surgery and it looks bad… you can just get another procedure done.  For instance, I've changed my nose about six times already, and the expense to me has been pretty minimal.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.1350517561031018e-43,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I think its a really fantastic idea to get surgery to change your appearance.  I feel this way for two reasons. First of all, it can make us feel a lot more self-confident.  If we really like our appearance we can feel a lot less shy when talking to people.  And it will be easier to interact and therefore we'll achieve more success in our personal and professional lives. Secondly, if we don't like the result of our surgery we can always change it back.  I mean, plastic surgery is really affordable these days, so if you get some surgery and it looks bad… you can just get another procedure done.  For instance, I've changed my nose about six times already, and the expense to me has been pretty minimal.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.1350517561031018e-43,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 708,
+    "word_count": 134,
+    "token_length": 155
+   }
+  ]
+ }
+}

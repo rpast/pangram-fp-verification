@@ -1,0 +1,33 @@
+{
+ "index": 40,
+ "sha256": "cb0be8ff1c9e23157a0b713f66f7aa98f3dcfff01fd66695198c84ffa8c09687",
+ "words": 140,
+ "queried_at": "2026-12-07T14:38:48.682983+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "If I am choosing between doing homework alone and doing it with others, I will choose to do homework with others for two main reasons. The first reason is that it is more fun to do homework with others. For example, when you do homework with your friends, you can chat with them when you get tired or feel bored, and this will help you relax and become more focused on your work later. As another reason, I prefer doing homework with others because we can engage in discussions. For instance, homework is very difficult sometimes. If you get stuck on a question, you can ask your friends who are doing the same homework, and these homework discussions will help you understand the concept and answer questions on your homework. For these reasons, I prefer to do homework with others.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 4.453749049804042e-26,
+  "fraction_ai_assisted": 3.762139887395919e-20,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "If I am choosing between doing homework alone and doing it with others, I will choose to do homework with others for two main reasons. The first reason is that it is more fun to do homework with others. For example, when you do homework with your friends, you can chat with them when you get tired or feel bored, and this will help you relax and become more focused on your work later. As another reason, I prefer doing homework with others because we can engage in discussions. For instance, homework is very difficult sometimes. If you get stuck on a question, you can ask your friends who are doing the same homework, and these homework discussions will help you understand the concept and answer questions on your homework. For these reasons, I prefer to do homework with others.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.8810744673419344e-20,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 783,
+    "word_count": 140,
+    "token_length": 156
+   }
+  ]
+ }
+}

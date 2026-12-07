@@ -1,0 +1,33 @@
+{
+ "index": 19,
+ "sha256": "e7e017088b46139f69cd6af0bd7383a1e5ef8339a74fffedf6b66b86c2c276b8",
+ "words": 104,
+ "queried_at": "2026-12-07T14:37:34.813290+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "The most important invention in my life is definitely the computer. I spend almost half of my waking hours on it. Definitely the computer，through the computer I can communicate with the world using the internet. And it helps me to become a more successful person. When I was selecting which university and which major to take after I graduated from the high school, the internet gave me a lot of useful information about the future of some of my prospective professions. I even talked with several people in those particular professions and got their opinions about it. And I think it is really helpful. ",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 3.4176268246417964e-41,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "The most important invention in my life is definitely the computer. I spend almost half of my waking hours on it. Definitely the computer，through the computer I can communicate with the world using the internet. And it helps me to become a more successful person. When I was selecting which university and which major to take after I graduated from the high school, the internet gave me a lot of useful information about the future of some of my prospective professions. I even talked with several people in those particular professions and got their opinions about it. And I think it is really helpful.",
+    "label": "Human Written",
+    "ai_assistance_score": 3.4176268246417964e-41,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 603,
+    "word_count": 105,
+    "token_length": 115
+   }
+  ]
+ }
+}

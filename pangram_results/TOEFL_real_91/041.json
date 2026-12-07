@@ -1,0 +1,33 @@
+{
+ "index": 41,
+ "sha256": "6dbc405c6d1eb55ff220b0dc5071eae8ead9770e20dbd07b00e5c52624a62dc9",
+ "words": 96,
+ "queried_at": "2026-12-07T14:38:51.050680+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I believe that being open-minded is what it takes to make a good leader. Many of us were brought up with a set of believes and values, so sometimes it's hard to accept new things. But leader with an open mind will offer you other respects of thinking, rather than getting you trapped by dogma. And also there's an honesty that comes with an open mind, you admit that there are still tons of things to be discovered, and that attitude will always urge you to learn more from others which is definitely great for teamwork.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I believe that being open-minded is what it takes to make a good leader. Many of us were brought up with a set of believes and values, so sometimes it's hard to accept new things. But leader with an open mind will offer you other respects of thinking, rather than getting you trapped by dogma. And also there's an honesty that comes with an open mind, you admit that there are still tons of things to be discovered, and that attitude will always urge you to learn more from others which is definitely great for teamwork.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 520,
+    "word_count": 99,
+    "token_length": 109
+   }
+  ]
+ }
+}

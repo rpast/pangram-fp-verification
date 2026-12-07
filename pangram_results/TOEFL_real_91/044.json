@@ -1,0 +1,33 @@
+{
+ "index": 44,
+ "sha256": "2fdf00b862ca580d03d835e34cf4e9e49a6ce795e4453a8f44297260b6c89b77",
+ "words": 121,
+ "queried_at": "2026-12-07T14:39:00.333734+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "In my opinion, schools should still allow sports that carry that risk despite the risk of serious physical injury. First of all, it is not the responsibility of schools to completely eliminate all risk from the lives of students. Otherwise, they would have to abolish any science labs that used chemicals or sharp objects because they pose a potential threat to safety. Furthermore, students and their families should be allowed to make personal decisions about what kind of activities they are participating in despite risk as long as they are not simultaneously endangering unknowing bystanders. Therefore, I firmly believe that schools should allow students to make decisions about what sports they will play, even when those sports contain some serious risks.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 5.605193857299268e-45,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "In my opinion, schools should still allow sports that carry that risk despite the risk of serious physical injury. First of all, it is not the responsibility of schools to completely eliminate all risk from the lives of students. Otherwise, they would have to abolish any science labs that used chemicals or sharp objects because they pose a potential threat to safety. Furthermore, students and their families should be allowed to make personal decisions about what kind of activities they are participating in despite risk as long as they are not simultaneously endangering unknowing bystanders. Therefore, I firmly believe that schools should allow students to make decisions about what sports they will play, even when those sports contain some serious risks.",
+    "label": "Human Written",
+    "ai_assistance_score": 5.605193857299268e-45,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 763,
+    "word_count": 121,
+    "token_length": 138
+   }
+  ]
+ }
+}

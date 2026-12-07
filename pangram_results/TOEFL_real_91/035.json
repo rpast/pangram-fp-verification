@@ -1,0 +1,33 @@
+{
+ "index": 35,
+ "sha256": "8ef86350d51fe5f3d6c4e631fc59aa654446e28875abc7b1accf80fce5a6a51f",
+ "words": 110,
+ "queried_at": "2026-12-07T14:38:31.069845+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I disagree with the idea that people should always be truthful. First of all, telling a white lie is better in many situations. For example, when parents lie to their kids that Santa Claus exists, their children will behave well for the whole year because they want to receive good presents from Santa. In addition, the other person may not really want to hear your honest answer anyway. For instance, when an overweight girl asks a guy if she is fat, she may want to hear the other person say “No, you are skinny.” In situations like this, it is better to lie. Therefore, people should not always be truthful.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 6.978519331081685e-27,
+  "fraction_ai_assisted": 1.345824629983091e-23,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I disagree with the idea that people should always be truthful. First of all, telling a white lie is better in many situations. For example, when parents lie to their kids that Santa Claus exists, their children will behave well for the whole year because they want to receive good presents from Santa. In addition, the other person may not really want to hear your honest answer anyway. For instance, when an overweight girl asks a guy if she is fat, she may want to hear the other person say “No, you are skinny.” In situations like this, it is better to lie. Therefore, people should not always be truthful.",
+    "label": "Human Written",
+    "ai_assistance_score": 6.736102202343945e-24,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 610,
+    "word_count": 110,
+    "token_length": 130
+   }
+  ]
+ }
+}

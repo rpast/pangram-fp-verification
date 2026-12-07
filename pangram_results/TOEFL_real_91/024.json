@@ -1,0 +1,33 @@
+{
+ "index": 24,
+ "sha256": "cc0365bdd854be4922599e57081056db067bb7e683a7ce67974a4b79c6dd3e2c",
+ "words": 99,
+ "queried_at": "2026-12-07T14:37:55.522962+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I'm afraid that I disagree. I can understand why college students want to take a one year break after graduation, but I believe that it's totally unnecessary for high school students to do so. Because before actually entering the society, college students may need to figure out what they really want to do in their lives. But most of high school graduates know few things, what they really need is to study, to gain knowledge for their future. I believe that after a gap year, they will find it difficult to catch up with the courses provided by college.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.3677883733683391e-37,
+  "fraction_ai_assisted": 2.620637233407371e-34,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I'm afraid that I disagree. I can understand why college students want to take a one year break after graduation, but I believe that it's totally unnecessary for high school students to do so. Because before actually entering the society, college students may need to figure out what they really want to do in their lives. But most of high school graduates know few things, what they really need is to study, to gain knowledge for their future. I believe that after a gap year, they will find it difficult to catch up with the courses provided by college.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.3116863916245885e-34,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 555,
+    "word_count": 101,
+    "token_length": 111
+   }
+  ]
+ }
+}

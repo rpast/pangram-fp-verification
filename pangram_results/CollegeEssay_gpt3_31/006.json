@@ -1,0 +1,33 @@
+{
+ "index": 6,
+ "sha256": "be33d0346b5e4c116e40030c2f2bba52662fddf2328a9d8ea537ded957b912be",
+ "words": 336,
+ "queried_at": "2026-12-07T14:41:53.147312+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Topic: Investigative Journalism\n\nAs a young person growing up in the digital age, I have come to realize the power of media and its impact. Among all forms of journalism, I find investigative journalism to be the most captivating. It's the kind of journalism that demands extensive research, patience, and persistence, but ultimately leads to uncovering the truth which may have otherwise gone unnoticed.\n\nIn a world of constantly circulating fake news and ever-increasing polarization, investigative journalism plays a significant role in revealing the truth about some of the most pressing issues facing our society. I remember being glued to my screen watching BBC's Panorama investigation into the Cambridge Analytica scandal. The team of journalists spent months delving into the details of the data scandal that impacted millions of Facebook users. They unmasked the sinister operations of the company that used personal data to manipulate voters and influence elections around the world.\n\nThe mere idea of exploring a complex issue, creating a lead, following it, gathering evidence, and ultimately unleashing it to the world makes me lose track of time. The passion and dedication of investigative journalists toward uncovering truth and justice excites me. I believe that journalists take on this role of being the watchdogs of society, and I am passionate about being part of it.\n\nCurrently, I read a wide variety of journalists and newspapers such as The Guardian, The Washington Post, and The New York Times to name a few. I have also attended online conferences, watched documentaries, and read books to gain more insights into the world of investigative journalism. Going forward, I am eager to join a college that provides opportunities to turn my passion for investigative journalism into a career.\n\nIn conclusion, investigative journalism is a concept that captivates me as it plays a vital role in shaping society. I am excited and determined to pursue a career in it, and I am looking forward to becoming part of a community that promotes transparency, accountability, and change in the world.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "Topic: Investigative Journalism\nAs a young person growing up in the digital age, I have come to realize the power of media and its impact. Among all forms of journalism, I find investigative journalism to be the most captivating. It's the kind of journalism that demands extensive research, patience, and persistence, but ultimately leads to uncovering the truth which may have otherwise gone unnoticed.\nIn a world of constantly circulating fake news and ever-increasing polarization, investigative journalism plays a significant role in revealing the truth about some of the most pressing issues facing our society. I remember being glued to my screen watching BBC's Panorama investigation into the Cambridge Analytica scandal. The team of journalists spent months delving into the details of the data scandal that impacted millions of Facebook users. They unmasked the sinister operations of the company that used personal data to manipulate voters and influence elections around the world.\nThe mere idea of exploring a complex issue, creating a lead, following it, gathering evidence, and ultimately unleashing it to the world makes me lose track of time. The passion and dedication of investigative journalists toward uncovering truth and justice excites me. I believe that journalists take on this role of being the watchdogs of society, and I am passionate about being part of it.\nCurrently, I read a wide variety of journalists and newspapers such as The Guardian, The Washington Post, and The New York Times to name a few. I have also attended online conferences, watched documentaries, and read books to gain more insights into the world of investigative journalism. Going forward, I am eager to join a college that provides opportunities to turn my passion for investigative journalism into a career.\nIn conclusion, investigative journalism is a concept that captivates me as it plays a vital role in shaping society. I am excited and determined to pursue a career in it, and I am looking forward to becoming part of a community that promotes transparency, accountability, and change in the world.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 2107,
+    "word_count": 339,
+    "token_length": 400
+   }
+  ]
+ }
+}

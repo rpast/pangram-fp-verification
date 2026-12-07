@@ -1,0 +1,33 @@
+{
+ "index": 74,
+ "sha256": "d639392beda66e0b08e75a05db6a7459968b8e01ac866c9deec19f05a70ed191",
+ "words": 104,
+ "queried_at": "2026-12-07T14:40:41.685676+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "There's no doubt that my favorite type of movie is drama. I've always loved movies since I was a little kid, but unlike most of the kids, I've never found action movies attractive. Exciting as they are, they are usually empty in the inside. It's likely that you'll remember nothing about them after a month. While I like to seek the wisdom in those dramas, to find out what the movies really want to say behind the scene. I grow so emotional attached to the people in the stories. I began to share their joy and sorrow. And I've learned so much from them.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.6815581571897805e-44,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "There's no doubt that my favorite type of movie is drama. I've always loved movies since I was a little kid, but unlike most of the kids, I've never found action movies attractive. Exciting as they are, they are usually empty in the inside. It's likely that you'll remember nothing about them after a month. While I like to seek the wisdom in those dramas, to find out what the movies really want to say behind the scene. I grow so emotional attached to the people in the stories. I began to share their joy and sorrow. And I've learned so much from them.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.6815581571897805e-44,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 555,
+    "word_count": 110,
+    "token_length": 123
+   }
+  ]
+ }
+}

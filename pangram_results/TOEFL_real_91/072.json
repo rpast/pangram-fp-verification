@@ -1,0 +1,33 @@
+{
+ "index": 72,
+ "sha256": "8cfac35d6ffcea45e141be41cb058eb0c706066a31410e6d398013884784d374",
+ "words": 106,
+ "queried_at": "2026-12-07T14:40:34.792914+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I believe being open-minded is what it takes to make a good friend. Most of us are brought up with a set of believes and values, so sometimes it can be tough to accept new things. But a friend with an open mind will introduce countless possibilities into your life and he or she can offer you the chance to change how you view the world. And also, there's an honesty that comes with an open mind, being open-minded means admitting that you do not know everything. It's always comfortable to be around friends like that, and they will help you explore more about the world.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I believe being open-minded is what it takes to make a good friend. Most of us are brought up with a set of believes and values, so sometimes it can be tough to accept new things. But a friend with an open mind will introduce countless possibilities into your life and he or she can offer you the chance to change how you view the world. And also, there's an honesty that comes with an open mind, being open-minded means admitting that you do not know everything. It's always comfortable to be around friends like that, and they will help you explore more about the world.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 572,
+    "word_count": 110,
+    "token_length": 119
+   }
+  ]
+ }
+}

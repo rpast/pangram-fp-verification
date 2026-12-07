@@ -1,0 +1,33 @@
+{
+ "index": 84,
+ "sha256": "564067c46381006837bb6d6bbd45786dfd5801a72b960c203cef18cb02a9546d",
+ "words": 107,
+ "queried_at": "2026-12-07T14:41:12.039284+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I believe the most important decision I've ever made would be going to engineering school. Being an engineer is something I've always been looking forward to since I was a little kid. It will allow me to bring out my creativity in my daily work, it will make the work a lot more fun. And I'd like it if I can build something that would last much longer even after I am gone, and seeing people benefit from my design will definitely give me great satisfaction. So going to engineering school really is a brand new start of my life. That's why it's so important to me.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 6.165713243029195e-44,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I believe the most important decision I've ever made would be going to engineering school. Being an engineer is something I've always been looking forward to since I was a little kid. It will allow me to bring out my creativity in my daily work, it will make the work a lot more fun. And I'd like it if I can build something that would last much longer even after I am gone, and seeing people benefit from my design will definitely give me great satisfaction. So going to engineering school really is a brand new start of my life. That's why it's so important to me.",
+    "label": "Human Written",
+    "ai_assistance_score": 6.165713243029195e-44,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 566,
+    "word_count": 112,
+    "token_length": 120
+   }
+  ]
+ }
+}

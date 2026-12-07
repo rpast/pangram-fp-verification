@@ -1,0 +1,33 @@
+{
+ "index": 63,
+ "sha256": "306aaa5c1e4b8f89d6389068bb1a14be424a6a367ccb7e9ce7f56e2cf3b6e054",
+ "words": 94,
+ "queried_at": "2026-12-07T14:40:03.467274+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "First, the most common purpose for us to study is to find a good job and there are much more opportunities in big cities than the small town. If I study in the big cities, I can do a part time job and seize the chance to work there after I graduate from university. In addition, a big city means more museums and theaters, which is attractive to me. I was taken to theater with my grandpa when I was four years old and since then I fell in love with operas and history.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "First, the most common purpose for us to study is to find a good job and there are much more opportunities in big cities than the small town. If I study in the big cities, I can do a part time job and seize the chance to work there after I graduate from university. In addition, a big city means more museums and theaters, which is attractive to me. I was taken to theater with my grandpa when I was four years old and since then I fell in love with operas and history.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 469,
+    "word_count": 94,
+    "token_length": 103
+   }
+  ]
+ }
+}

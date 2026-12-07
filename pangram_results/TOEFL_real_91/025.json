@@ -1,0 +1,33 @@
+{
+ "index": 25,
+ "sha256": "b131856754be7a82e327cdef4ee6e165b03cf46fe58f013f4b15d073b076e2a0",
+ "words": 100,
+ "queried_at": "2026-12-07T14:37:58.126137+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Definitely by phone calls. First of all, letter and emails takes too much of time. You have to organize your thoughts and write them down, and it's likely that you will miss something while writing, and it would be days before people can get your letter. Plus, writing a letter is like telling your feelings to a piece of paper, it doesn't feel real. But using phone calls is totally different, the distance doesn't seem to matter anymore when you hear the voice of your loved ones. And you can do it any time you want, it's much more convenient.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 2.026491135111381e-30,
+  "fraction_ai_assisted": 9.932970427131524e-34,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Definitely by phone calls. First of all, letter and emails takes too much of time. You have to organize your thoughts and write them down, and it's likely that you will miss something while writing, and it would be days before people can get your letter. Plus, writing a letter is like telling your feelings to a piece of paper, it doesn't feel real. But using phone calls is totally different, the distance doesn't seem to matter anymore when you hear the voice of your loved ones. And you can do it any time you want, it's much more convenient.",
+    "label": "Human Written",
+    "ai_assistance_score": 2.0269878520042644e-30,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 546,
+    "word_count": 104,
+    "token_length": 118
+   }
+  ]
+ }
+}

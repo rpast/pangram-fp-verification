@@ -1,0 +1,33 @@
+{
+ "index": 54,
+ "sha256": "de3997015ea6b29c068a556457d3133a5a2a4b1c79ad58ae349018ba07219a25",
+ "words": 108,
+ "queried_at": "2026-12-07T14:39:32.740818+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Novels is no doubt my favorite form of literature. I've always loved reading since I was a little kid, and like most of the kids, novels are the first books I started to read. They are fun, they are relatively easy to understand, and most importantly, I loved to adventure with the heroes in the novels. When I grow up, I start to seek the wisdom in those novels, to find out what the authors really want to say behind the words. I grow so emotional attached to the people in the stories. I began to share their joy and sorrow. And I've learned so much from them.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.5876711600800177e-42,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Novels is no doubt my favorite form of literature. I've always loved reading since I was a little kid, and like most of the kids, novels are the first books I started to read. They are fun, they are relatively easy to understand, and most importantly, I loved to adventure with the heroes in the novels. When I grow up, I start to seek the wisdom in those novels, to find out what the authors really want to say behind the words. I grow so emotional attached to the people in the stories. I began to share their joy and sorrow. And I've learned so much from them.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.5876711600800177e-42,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 563,
+    "word_count": 110,
+    "token_length": 125
+   }
+  ]
+ }
+}

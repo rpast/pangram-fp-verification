@@ -1,0 +1,33 @@
+{
+ "index": 52,
+ "sha256": "97a09ea06a8830e730ad26d858d9611fd319d504606d6f19aaac782b900225bb",
+ "words": 137,
+ "queried_at": "2026-12-07T14:39:25.981659+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "In my point of view, government should provide fund to build museums and theaters because they serve as exhibition centers for people to know about the history and culture of the country. The range of museums is fantastic—there are museums of ancient history and archaeology, of natural history and even museums for such things as transportation and crime! And because the museums often hold new exhibitions, there is always something different to see. Theaters offer people a big place to enjoy a variety of operas and plays of different regions. Meanwhile, the building of the museums and theaters will enhance the cultural exchange between countries. They are also one of the contributing factors that promote the national economy. That's why I think it's a good idea for government to help with the building of museums and theaters.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "In my point of view, government should provide fund to build museums and theaters because they serve as exhibition centers for people to know about the history and culture of the country. The range of museums is fantastic—there are museums of ancient history and archaeology, of natural history and even museums for such things as transportation and crime! And because the museums often hold new exhibitions, there is always something different to see. Theaters offer people a big place to enjoy a variety of operas and plays of different regions. Meanwhile, the building of the museums and theaters will enhance the cultural exchange between countries. They are also one of the contributing factors that promote the national economy. That's why I think it's a good idea for government to help with the building of museums and theaters.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 836,
+    "word_count": 140,
+    "token_length": 154
+   }
+  ]
+ }
+}

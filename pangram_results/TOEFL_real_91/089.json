@@ -1,0 +1,33 @@
+{
+ "index": 89,
+ "sha256": "6f4092e04c91e91e7b29f62afd361348c2ff65564394697ad42dc88a29f179f7",
+ "words": 128,
+ "queried_at": "2026-12-07T14:41:26.379528+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Well, I think there are several ways to keep myself healthy. As for physical health, I'll do some exercise regularly. For example, I'll work out in a gym or play ball games with my friends, such as basketball or volleyball and I will try to keep a healthy diet which means to avoid eating fast food that are high in oil, sugar and salt. And I will try to eat more fresh fruits and vegetables. And as for my mental health, I think I will try to listen to some light music before going to bed. It will help improve the quality of sleep. And when I run into some bad things I'll complain to my close friends or parents rather than keep all the pressure to myself.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.401298464324817e-45,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Well, I think there are several ways to keep myself healthy. As for physical health, I'll do some exercise regularly. For example, I'll work out in a gym or play ball games with my friends, such as basketball or volleyball and I will try to keep a healthy diet which means to avoid eating fast food that are high in oil, sugar and salt. And I will try to eat more fresh fruits and vegetables. And as for my mental health, I think I will try to listen to some light music before going to bed. It will help improve the quality of sleep. And when I run into some bad things I'll complain to my close friends or parents rather than keep all the pressure to myself.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.401298464324817e-45,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 660,
+    "word_count": 131,
+    "token_length": 144
+   }
+  ]
+ }
+}

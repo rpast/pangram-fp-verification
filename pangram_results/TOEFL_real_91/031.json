@@ -1,0 +1,33 @@
+{
+ "index": 31,
+ "sha256": "6658e2b100a8c72e28af50a03be54991699748cdca50fd510782fff110e6095f",
+ "words": 105,
+ "queried_at": "2026-12-07T14:38:16.367662+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I'd like to talk to Alan Shore from the TV series Boston Legal. He is the kind of person I admire. He is decent, a man of his word, one of the very few that I regard as having a strong sense of justice. Yet he is not bound up by the rules and knows when to break them to achieve the ultimate good. And he is interesting and eloquent, all the things that I desire to have. I want to talk to him about how to balance when you want to have principles and yet not bound up by them at the same time. ",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I'd like to talk to Alan Shore from the TV series Boston Legal. He is the kind of person I admire. He is decent, a man of his word, one of the very few that I regard as having a strong sense of justice. Yet he is not bound up by the rules and knows when to break them to achieve the ultimate good. And he is interesting and eloquent, all the things that I desire to have. I want to talk to him about how to balance when you want to have principles and yet not bound up by them at the same time.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 494,
+    "word_count": 106,
+    "token_length": 116
+   }
+  ]
+ }
+}

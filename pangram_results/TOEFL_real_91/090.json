@@ -1,0 +1,33 @@
+{
+ "index": 90,
+ "sha256": "44c18596f4b47e27749b7e77818470021749ecf31f6cc022425c9f7f660098e2",
+ "words": 102,
+ "queried_at": "2026-12-07T14:41:28.747044+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "On my journey to Paris, I got the chance to see one of the finest work of DaVinci's, Mona Lisa, which I love very much. Mona Lisa's reputation rests on the mysterious half smile. We know that many paintings are to capture the motion, so when we are watching the lady, we can see a full smile blooming in front of our eyes. But sometimes we can get very confused too. We don't know if her face is beaming in the next moment or will it lose all traces of smile. It certainly builds a complicated connection between us and Mona Lisa.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "On my journey to Paris, I got the chance to see one of the finest work of DaVinci's, Mona Lisa, which I love very much. Mona Lisa's reputation rests on the mysterious half smile. We know that many paintings are to capture the motion, so when we are watching the lady, we can see a full smile blooming in front of our eyes. But sometimes we can get very confused too. We don't know if her face is beaming in the next moment or will it lose all traces of smile. It certainly builds a complicated connection between us and Mona Lisa.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 530,
+    "word_count": 105,
+    "token_length": 120
+   }
+  ]
+ }
+}

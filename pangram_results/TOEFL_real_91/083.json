@@ -1,0 +1,33 @@
+{
+ "index": 83,
+ "sha256": "0a0842bcd6faedfc81f138bac5df67fb7376a32a1389042b9e4d0cc6905b34ee",
+ "words": 103,
+ "queried_at": "2026-12-07T14:41:09.411537+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Studying in big cities definitely works with me. I went to college in Beijing, which is one of the biggest cities of China. To be honest I didn't care for this city in the beginning, but its charm grows on me. We know that going to college is not all about gaining knowledge from textbooks, getting prepared for entering the society and meeting people are also important. Beijing is an excellent city for these things. It's full of opportunities and passionate people. Plus, most of the best universities are in big cities, so studying here is good for your academic life as well.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 7.355415639240965e-42,
+  "fraction_ai_assisted": 3.451646808873085e-36,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Studying in big cities definitely works with me. I went to college in Beijing, which is one of the biggest cities of China. To be honest I didn't care for this city in the beginning, but its charm grows on me. We know that going to college is not all about gaining knowledge from textbooks, getting prepared for entering the society and meeting people are also important. Beijing is an excellent city for these things. It's full of opportunities and passionate people. Plus, most of the best universities are in big cities, so studying here is good for your academic life as well.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.7258307584508833e-36,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 580,
+    "word_count": 105,
+    "token_length": 118
+   }
+  ]
+ }
+}

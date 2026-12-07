@@ -1,0 +1,33 @@
+{
+ "index": 2,
+ "sha256": "1236b2bec233193ede2d3826a9e7bcfdb79d0153152bc356c454789ac6dd7705",
+ "words": 242,
+ "queried_at": "2026-12-07T14:41:38.252255+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "During my sophomore year of high school, I signed up for the school's debate team. It was a decision that would spark a period of personal growth and a new understanding of myself and others.\n\nAt first, I was intimidated by the sight of my debate opponents. They were well-spoken, confident and articulate. But, as I started attending more debates and practicing with my teammates, I began to appreciate the art of persuasive speaking. I found myself developing a keen interest in public speaking, and my performances began to improve.\n\nSoon enough, I was taking on leadership roles on my team, helping my novice teammates and contributing to the team's overall success. I also discovered that debates were a way to connect with people of different backgrounds and perspectives. It was an opportunity to learn from others and to step outside of my comfort zone.\n\nThis experience taught me that personal growth often comes from taking risks and trying new things. It also showed me that we can learn a lot from others, even those whom we disagree with. I left the debate team with a new perspective on the importance of effective communication and the value of listening to others.\n\nOverall, my time on the debate team sparked a period of personal growth that continues to influence my life today. It taught me to be more confident, empathetic, and open-minded, and it inspired me to continue pursuing new challenges and opportunities.",
+  "version": "4.1",
+  "headline": "AI Generated",
+  "prediction": "We believe that this entire text is AI.",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 7.006492321624085e-45,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+   {
+    "text": "During my sophomore year of high school, I signed up for the school's debate team. It was a decision that would spark a period of personal growth and a new understanding of myself and others.\nAt first, I was intimidated by the sight of my debate opponents. They were well-spoken, confident and articulate. But, as I started attending more debates and practicing with my teammates, I began to appreciate the art of persuasive speaking. I found myself developing a keen interest in public speaking, and my performances began to improve.\nSoon enough, I was taking on leadership roles on my team, helping my novice teammates and contributing to the team's overall success. I also discovered that debates were a way to connect with people of different backgrounds and perspectives. It was an opportunity to learn from others and to step outside of my comfort zone.\nThis experience taught me that personal growth often comes from taking risks and trying new things. It also showed me that we can learn a lot from others, even those whom we disagree with. I left the debate team with a new perspective on the importance of effective communication and the value of listening to others.\nOverall, my time on the debate team sparked a period of personal growth that continues to influence my life today. It taught me to be more confident, empathetic, and open-minded, and it inspired me to continue pursuing new challenges and opportunities.",
+    "label": "AI-Generated",
+    "ai_assistance_score": 1.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 1430,
+    "word_count": 246,
+    "token_length": 278
+   }
+  ]
+ }
+}

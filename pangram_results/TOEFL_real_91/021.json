@@ -1,0 +1,33 @@
+{
+ "index": 21,
+ "sha256": "9a787c41c49a3d4bedec5ffa9b093a47e6da0e327b5c084043935b3dc1dbdbf8",
+ "words": 111,
+ "queried_at": "2026-12-07T14:37:42.143308+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "Allen Iverson, the NBA superstar, is definitely one of the people for whom I have a huge admiration. I admire him a lot because he is such a hard-working guy that you would feel like there’s nothing he cannot do. Once I watched an interview of his coach in high school on NBC. He said that Allen was just super diligent. He was always the first person that arrived for the training, and always the last one to leave. He usually stayed for another 2 hours after all his teammates left for dinner. So it’s definitely his hard work that made him one of the most phenomenal players in the league.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 2.1860256043467146e-43,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "Allen Iverson, the NBA superstar, is definitely one of the people for whom I have a huge admiration. I admire him a lot because he is such a hard-working guy that you would feel like there’s nothing he cannot do. Once I watched an interview of his coach in high school on NBC. He said that Allen was just super diligent. He was always the first person that arrived for the training, and always the last one to leave. He usually stayed for another 2 hours after all his teammates left for dinner. So it’s definitely his hard work that made him one of the most phenomenal players in the league.",
+    "label": "Human Written",
+    "ai_assistance_score": 1.0930128021733573e-43,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 592,
+    "word_count": 114,
+    "token_length": 130
+   }
+  ]
+ }
+}

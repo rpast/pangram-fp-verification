@@ -1,0 +1,33 @@
+{
+ "index": 77,
+ "sha256": "bd316afa907c9b6fd56895925ce2ef8c6ad49b96ae9255eb8d28e08b47e2ba5c",
+ "words": 108,
+ "queried_at": "2026-12-07T14:40:50.066642+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I definitely think that it is TV that influences me most among the three. First, from the news broadcasting in the television, we can know what is happening in the outside world even without stepping out our living room with television in it. I just want to keep myself informed of what's going on in the world. And second, watching television with family members after supper is a good way to relax after a hard day's work. What's more, its visual effect makes me feel less stressed and has a great influence on the way I think and talk. So that's why I think it influences me most.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I definitely think that it is TV that influences me most among the three. First, from the news broadcasting in the television, we can know what is happening in the outside world even without stepping out our living room with television in it. I just want to keep myself informed of what's going on in the world. And second, watching television with family members after supper is a good way to relax after a hard day's work. What's more, its visual effect makes me feel less stressed and has a great influence on the way I think and talk. So that's why I think it influences me most.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 583,
+    "word_count": 112,
+    "token_length": 122
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 70,
+ "sha256": "4b8fff86cc05ea585abfddea0c0ae31d0d1d238f90f6cfbd1c103ea4e96350fa",
+ "words": 95,
+ "queried_at": "2026-12-07T14:40:29.613546+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I prefer to work at office for two reasons. First, it will be more efficient for me to work at office. Last week, I had a bad cough and I had to work at home. I found I couldn't concentrate on work because the environment was so comfortable that all I wanted to do was sleeping. Second, it will be helpful to work at office because I can discuss some problems with my colleagues directly. There is no doubt that in this way can I figure out the problem and finish the work more quickly.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I prefer to work at office for two reasons. First, it will be more efficient for me to work at office. Last week, I had a bad cough and I had to work at home. I found I couldn't concentrate on work because the environment was so comfortable that all I wanted to do was sleeping. Second, it will be helpful to work at office because I can discuss some problems with my colleagues directly. There is no doubt that in this way can I figure out the problem and finish the work more quickly.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 486,
+    "word_count": 96,
+    "token_length": 105
+   }
+  ]
+ }
+}

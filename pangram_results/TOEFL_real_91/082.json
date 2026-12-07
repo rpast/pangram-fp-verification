@@ -1,0 +1,33 @@
+{
+ "index": 82,
+ "sha256": "7463bda09f501c74444be4e3653012c0e08d9cdb9e532dbe192b63786090b8e6",
+ "words": 111,
+ "queried_at": "2026-12-07T14:41:06.722069+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "In my opinion a good friend should have the following qualities: supportive and caring. It is a well known saying that a friend in need is a friend indeed. Therefore, a friend should stand by you in the hour of any sort of need. They can be my friends in sunshine and in shade. They can make me feel a definite sense of trust. Then he/she should be very caring. When I am suffering hard times, or confronting difficulties, he/she can give me a hand and help me overcome the troubles. Also, I'd love to spend more time with someone who can make me laugh and is fun to be around.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.1144322657718864e-36,
+  "fraction_ai_assisted": 4.54083484484227e-29,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "In my opinion a good friend should have the following qualities: supportive and caring. It is a well known saying that a friend in need is a friend indeed. Therefore, a friend should stand by you in the hour of any sort of need. They can be my friends in sunshine and in shade. They can make me feel a definite sense of trust. Then he/she should be very caring. When I am suffering hard times, or confronting difficulties, he/she can give me a hand and help me overcome the troubles. Also, I'd love to spend more time with someone who can make me laugh and is fun to be around.",
+    "label": "Human Written",
+    "ai_assistance_score": 2.270417422421135e-29,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 577,
+    "word_count": 114,
+    "token_length": 128
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "index": 11,
+ "sha256": "c2084fb2fe5936d73c8766f41c8bb2ebd486addb26d2d27a82b0812df5c28a1b",
+ "words": 101,
+ "queried_at": "2026-12-07T14:37:07.849125+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "The Spring Festival celebrates the coming of Chinese New Year. And there's no doubt that it's my favorite festival. After one year of hard work, people always come back home to celebrate Spring Festival with their family. In this fast-paced world, you might find it hard to spend some quality time with them. But the Spring Festival gives you the chance to be with your loved ones. And also, Jiaozi, which is my favorite food, is served on this festival. Besides, it's a lot of fun making Jiaozi together with your family. That's another reason why I love about Spring Festival.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "The Spring Festival celebrates the coming of Chinese New Year. And there's no doubt that it's my favorite festival. After one year of hard work, people always come back home to celebrate Spring Festival with their family. In this fast-paced world, you might find it hard to spend some quality time with them. But the Spring Festival gives you the chance to be with your loved ones. And also, Jiaozi, which is my favorite food, is served on this festival. Besides, it's a lot of fun making Jiaozi together with your family. That's another reason why I love about Spring Festival.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 578,
+    "word_count": 106,
+    "token_length": 126
+   }
+  ]
+ }
+}

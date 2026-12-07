@@ -1,0 +1,33 @@
+{
+ "index": 28,
+ "sha256": "94ba99caae96f32060f52447d6dc500905d802413550b185f0f99f6c3b3e59f0",
+ "words": 107,
+ "queried_at": "2026-12-07T14:38:07.847798+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "There is a notebook that means a lot to me. I've always loved reading and I started writing my own stories years ago. One day a friend of mine found the pile of paper I kept my stories on and asked me to let him read them. I was kind of reluctant but still a little glad that he found them, so I agreed. After few days he handed me my stories along with this notebook, telling me to keep writing and one day I may become a good writer. For that I was really grateful, and that notebook encouraged me to keep on writing ever since.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "There is a notebook that means a lot to me. I've always loved reading and I started writing my own stories years ago. One day a friend of mine found the pile of paper I kept my stories on and asked me to let him read them. I was kind of reluctant but still a little glad that he found them, so I agreed. After few days he handed me my stories along with this notebook, telling me to keep writing and one day I may become a good writer. For that I was really grateful, and that notebook encouraged me to keep on writing ever since.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 530,
+    "word_count": 108,
+    "token_length": 117
+   }
+  ]
+ }
+}

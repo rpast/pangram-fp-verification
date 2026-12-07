@@ -1,0 +1,33 @@
+{
+ "index": 32,
+ "sha256": "9cd8adf5c0a89bcf9862f1acaa91bc75c85309bc5078a975786a98cffea1b121",
+ "words": 86,
+ "queried_at": "2026-12-07T14:38:18.774312+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "First of all, cooking can be a lot of fun, while cooking with you family can double the fun. Once you know about the basics of cooking, it opens a door to a whole new world, it brings out all of your creativity. And also, when eating at home, you know what you are putting into your dishes, it's apparently much healthier. And you can also control the ingredients of your meal, less fat and salt, more protein and fiber is always good for keeping fit.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "First of all, cooking can be a lot of fun, while cooking with you family can double the fun. Once you know about the basics of cooking, it opens a door to a whole new world, it brings out all of your creativity. And also, when eating at home, you know what you are putting into your dishes, it's apparently much healthier. And you can also control the ingredients of your meal, less fat and salt, more protein and fiber is always good for keeping fit.",
+    "label": "Human Written",
+    "ai_assistance_score": 0.0,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 451,
+    "word_count": 87,
+    "token_length": 100
+   }
+  ]
+ }
+}

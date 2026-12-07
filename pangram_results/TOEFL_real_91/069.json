@@ -1,0 +1,33 @@
+{
+ "index": 69,
+ "sha256": "6a3b2642dbb9c81d78c06a7eb9477f6c206a2d27c7acdddf13b744681cd93853",
+ "words": 141,
+ "queried_at": "2026-12-07T14:40:24.249018+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "If I only have a small amount of money left, I will spend it for two main reasons. First of all, I will spend my money on taking a class because my knowledge and skill can help me earn a lot of money. Therefore, the money that I spend on a class is a very good investment in myself. In addition, I will spend my money because I want to take good care of myself and make sure that I don’t get sick. With only a small amount of money left, I know that I won’t have the money to pay for medical bills if I get really sick and have to go to the hospital. Therefore, by taking care of myself first, I can reduce my chances of getting sick later on. For these reasons, I will spend money now.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 1.064986832886861e-43,
+  "fraction_ai_assisted": 4.0896895681319786e-41,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "If I only have a small amount of money left, I will spend it for two main reasons. First of all, I will spend my money on taking a class because my knowledge and skill can help me earn a lot of money. Therefore, the money that I spend on a class is a very good investment in myself. In addition, I will spend my money because I want to take good care of myself and make sure that I don’t get sick. With only a small amount of money left, I know that I won’t have the money to pay for medical bills if I get really sick and have to go to the hospital. Therefore, by taking care of myself first, I can reduce my chances of getting sick later on. For these reasons, I will spend money now.",
+    "label": "Human Written",
+    "ai_assistance_score": 2.0555647173180742e-41,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 686,
+    "word_count": 143,
+    "token_length": 158
+   }
+  ]
+ }
+}

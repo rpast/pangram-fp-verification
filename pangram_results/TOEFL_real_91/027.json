@@ -1,0 +1,33 @@
+{
+ "index": 27,
+ "sha256": "5d41d2f46bf1ed1100ecfc5540efb147d580883798fa8434dcc52995b6d6be72",
+ "words": 125,
+ "queried_at": "2026-12-07T14:38:04.669264+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I definitely prefer to watch the news only occasionally. There are two reasons for this. First of all, too much time spent watching the nightly news makes me feel really anxious.  For instance, if I hear about some new war or disaster every day of the week I get really depressed and this make it a lot harder to function in my daily life. Secondly, I think watching the news every day can be a waste of time. Like, if I spend an hour every day watching a news broadcast I just don't have enough time for more important things. For example, this month I stopped watching the nightly news and suddenly it became a lot easier to get all of my homework assignments done.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 6.54718872397234e-40,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I definitely prefer to watch the news only occasionally. There are two reasons for this. First of all, too much time spent watching the nightly news makes me feel really anxious.  For instance, if I hear about some new war or disaster every day of the week I get really depressed and this make it a lot harder to function in my daily life. Secondly, I think watching the news every day can be a waste of time. Like, if I spend an hour every day watching a news broadcast I just don't have enough time for more important things. For example, this month I stopped watching the nightly news and suddenly it became a lot easier to get all of my homework assignments done.",
+    "label": "Human Written",
+    "ai_assistance_score": 6.54718872397234e-40,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 667,
+    "word_count": 126,
+    "token_length": 141
+   }
+  ]
+ }
+}

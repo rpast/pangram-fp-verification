@@ -1,0 +1,33 @@
+{
+ "index": 75,
+ "sha256": "25ca53e1e73cbc91b970a3fb8eb15b8689099a1b1f00014ab8bf8e3ca054e5c4",
+ "words": 98,
+ "queried_at": "2026-12-07T14:40:45.136657+00:00",
+ "client": "rest",
+ "endpoint": "https://text.api.pangram.com/v3",
+ "response": {
+  "text": "I'm afraid that I disagree. It's not like that I don't like a relaxing life style, it's just that there are so many goals to fulfill in my life. There are tons of books I plan to read, I want to buy a fancy RV for my parents, I want to travel around the world, to learn several new languages, but none of them will happen unless financial issues are no longer a problem for me. So I have to study and work hard to earn enough money for those things. I just can't afford a relaxing life.",
+  "version": "4.1",
+  "headline": "Human Written",
+  "prediction": "We believe that this entire text is human-written.",
+  "prediction_short": "Human",
+  "fraction_ai": 7.053707246086313e-36,
+  "fraction_ai_assisted": 6.288367273809307e-33,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+   {
+    "text": "I'm afraid that I disagree. It's not like that I don't like a relaxing life style, it's just that there are so many goals to fulfill in my life. There are tons of books I plan to read, I want to buy a fancy RV for my parents, I want to travel around the world, to learn several new languages, but none of them will happen unless financial issues are no longer a problem for me. So I have to study and work hard to earn enough money for those things. I just can't afford a relaxing life.",
+    "label": "Human Written",
+    "ai_assistance_score": 3.151237337693556e-33,
+    "confidence": "High",
+    "start_index": 0,
+    "end_index": 486,
+    "word_count": 103,
+    "token_length": 113
+   }
+  ]
+ }
+}
